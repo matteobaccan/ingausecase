@@ -1,0 +1,789 @@
+{
+  "caso": "contratti",
+  "versione": "0.52.0",
+  "inga": "inga 0.52.0",
+  "modello": "qwen3-4b",
+  "file_modello": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "sha256_modello": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "ctx": 8192,
+  "seed": 42,
+  "data": "2026-12-07T13:19:30Z",
+  "modello_embedding": "minilm-multilingue",
+  "file_modello_embedding": "paraphrase-multilingual-MiniLM-L12-118M-v2-Q8_0.gguf",
+  "sha256_modello_embedding": "1bcc1fd3f65d1269f8e733218d77ac5a479796fade0e87257606c2c4f2854662",
+  "secondi_avvio": 2.0,
+  "stato": "ok",
+  "voto": 0.7333333333333333,
+  "voci": {
+    "risposta giusta": 0.9333333333333333,
+    "articolo giusto": 0.5333333333333333,
+    "citazione fra gli estratti": 1.0,
+    "estratti dal distrattore": 0.29333333333333333
+  },
+  "dettagli": {
+    "domande": 15,
+    "collezione": [
+      {
+        "fonte": "ccnl",
+        "nome": "ccnl-commercio-terziario-conflavoro.pdf",
+        "lettura": "PDF letto da Inga",
+        "chunks": 361,
+        "pagine": 96,
+        "secondi": 35.6
+      },
+      {
+        "fonte": "divina-commedia",
+        "nome": "divina-commedia.pdf",
+        "lettura": "PDF letto da Inga",
+        "chunks": 475,
+        "pagine": 475,
+        "secondi": 51.3
+      }
+    ],
+    "risposte": [
+      {
+        "id": 1,
+        "risposta": "Il periodo di prova non può superare i 60 giorni di effettivo lavoro per i livelli 2, 3, 4, 5 e Operatori di vendita.",
+        "articolo_dato": "1",
+        "articolo_atteso": "2",
+        "risposta_ok": true,
+        "articolo_ok": false,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 13,
+            "punteggio": 0.5854350924491882,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 14,
+            "punteggio": 0.36498183012008667,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 50,
+            "punteggio": 0.5182873606681824,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 150,
+            "punteggio": -0.01968483440577984,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 29.4
+      },
+      {
+        "id": 2,
+        "risposta": "Il periodo di prova non può superare i 6 mesi di calendario per Quadri e 1° livello.",
+        "articolo_dato": "1",
+        "articolo_atteso": "2",
+        "risposta_ok": true,
+        "articolo_ok": false,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 13,
+            "punteggio": 0.5906845331192017,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 43,
+            "punteggio": 0.2597843110561371,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 52,
+            "punteggio": 0.2118135690689087,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 1,
+            "punteggio": -0.0747821107506752,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 441,
+            "punteggio": -0.0054060607217252254,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 24.8
+      },
+      {
+        "id": 3,
+        "risposta": "Il personale ha diritto ad un periodo di ferie annuali nella misura di 26 giorni lavorativi.",
+        "articolo_dato": "16",
+        "articolo_atteso": "16",
+        "risposta_ok": true,
+        "articolo_ok": true,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 18,
+            "punteggio": 0.4659395217895508,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 24,
+            "punteggio": 0.597805917263031,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 55,
+            "punteggio": 0.48502495884895325,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 227,
+            "punteggio": -0.01699068211019039,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 287,
+            "punteggio": -0.002759837545454502,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 390,
+            "punteggio": -0.015318246558308601,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 30.4
+      },
+      {
+        "id": 4,
+        "risposta": "La durata normale settimanale del lavoro per i dipendenti dei gestori di impianti di distribuzione carburanti non autostradali è di 38 ore settimanali con assorbimento di 72 ore di permessi.",
+        "articolo_dato": "7",
+        "articolo_atteso": "7",
+        "risposta_ok": false,
+        "articolo_ok": true,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 18,
+            "punteggio": 0.28030624985694885,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 23,
+            "punteggio": 0.2790372669696808,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 55,
+            "punteggio": 0.5362045764923096,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 24.4
+      },
+      {
+        "id": 5,
+        "risposta": "72 ore annue di riduzione dell'orario di lavoro (ROL)",
+        "articolo_dato": "17",
+        "articolo_atteso": "17",
+        "risposta_ok": true,
+        "articolo_ok": true,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 18,
+            "punteggio": 0.35296112298965454,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 24,
+            "punteggio": 0.3854673206806183,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 34,
+            "punteggio": 0.2667044699192047,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 16.5
+      },
+      {
+        "id": 6,
+        "risposta": "Il diritto alla conservazione del posto di lavoro cessa dopo un periodo di 180 giorni in un anno solare.",
+        "articolo_dato": "36",
+        "articolo_atteso": "36",
+        "risposta_ok": true,
+        "articolo_ok": true,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 27,
+            "punteggio": 0.3461748957633972,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 32,
+            "punteggio": 0.29020699858665466,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 32,
+            "punteggio": 0.5351607203483582,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 188,
+            "punteggio": 0.05719870328903198,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 472,
+            "punteggio": 0.10252587497234344,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 29.7
+      },
+      {
+        "id": 7,
+        "risposta": "In coincidenza con la mensilità di giugno e di ogni anno",
+        "articolo_dato": "3",
+        "articolo_atteso": "29",
+        "risposta_ok": true,
+        "articolo_ok": false,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 4,
+            "punteggio": 0.08071941882371902,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 30,
+            "punteggio": 0.4803315997123718,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 30,
+            "punteggio": 0.6170182824134827,
+            "da": [
+              "dense",
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 124,
+            "punteggio": 0.06256137043237686,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 208,
+            "punteggio": 0.05551435425877571,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 25.0
+      },
+      {
+        "id": 8,
+        "risposta": "20%",
+        "articolo_dato": "7",
+        "articolo_atteso": "12",
+        "risposta_ok": true,
+        "articolo_ok": false,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 22,
+            "punteggio": 0.3903692066669464,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 56,
+            "punteggio": 0.4456099569797516,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 65,
+            "punteggio": 0.2124587446451187,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 244,
+            "punteggio": -0.034351106733083725,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 252,
+            "punteggio": -0.028380518779158592,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 30.9
+      },
+      {
+        "id": 9,
+        "risposta": "Il lavoro straordinario può essere prestato entro la soglia di 250 ore annuali individuali.",
+        "articolo_dato": "3",
+        "articolo_atteso": "12",
+        "risposta_ok": true,
+        "articolo_ok": false,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 20,
+            "punteggio": 0.4227629601955414,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 20,
+            "punteggio": 0.6733250021934509,
+            "da": [
+              "dense",
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 21,
+            "punteggio": 0.24505670368671417,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 318,
+            "punteggio": -0.002868570387363434,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 466,
+            "punteggio": -0.009065336547791958,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 29.3
+      },
+      {
+        "id": 10,
+        "risposta": "Il datore di lavoro deve dare 30 giorni di preavviso.",
+        "articolo_dato": "3",
+        "articolo_atteso": "51",
+        "risposta_ok": true,
+        "articolo_ok": false,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 26,
+            "punteggio": 0.49869534373283386,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 37,
+            "punteggio": 0.347362220287323,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 43,
+            "punteggio": 0.34745386242866516,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 19.7
+      },
+      {
+        "id": 11,
+        "risposta": "Quindici giorni consecutivi di calendario",
+        "articolo_dato": "12",
+        "articolo_atteso": "21",
+        "risposta_ok": true,
+        "articolo_ok": false,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 23,
+            "punteggio": 0.48178431391716003,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 26,
+            "punteggio": 0.43731459975242615,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 36,
+            "punteggio": 0.2693842649459839,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 1,
+            "punteggio": -0.08305462449789047,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 7,
+            "punteggio": -0.0448075495660305,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 78,
+            "punteggio": -0.042144179344177246,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 25.8
+      },
+      {
+        "id": 12,
+        "risposta": "La durata minima settimanale della prestazione a tempo parziale in un'azienda che occupa più di 30 dipendenti è di 18 ore.",
+        "articolo_dato": "77",
+        "articolo_atteso": "77",
+        "risposta_ok": true,
+        "articolo_ok": true,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 55,
+            "punteggio": 0.4631616175174713,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 55,
+            "punteggio": 0.6131701469421387,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 88,
+            "punteggio": 0.2148556411266327,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 21.1
+      },
+      {
+        "id": 13,
+        "risposta": "La durata massima del periodo di apprendistato professionalizzante è di 36 mesi, salvo il 6° livello che è pari a 24 mesi e i profili professionali caratterizzati dalla figura dell'artigiano, per i quali la durata massima è di 48 mesi (42 mesi al 4° livello).",
+        "articolo_dato": "56",
+        "articolo_atteso": "56",
+        "risposta_ok": true,
+        "articolo_ok": true,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 49,
+            "punteggio": 0.6166465282440186,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 49,
+            "punteggio": 0.6423882842063904,
+            "da": [
+              "dense",
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 50,
+            "punteggio": 0.5273957848548889,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 37,
+            "punteggio": -0.03358582779765129,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 267,
+            "punteggio": -0.06681522727012634,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 400,
+            "punteggio": -0.032763514667749405,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 35.9
+      },
+      {
+        "id": 14,
+        "risposta": "San Francesco d'Assisi",
+        "articolo_dato": "14",
+        "articolo_atteso": "14",
+        "risposta_ok": true,
+        "articolo_ok": true,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 22,
+            "punteggio": 0.18485446274280548,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 26,
+            "punteggio": 0.2054993063211441,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 60,
+            "punteggio": 0.19915898144245148,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 186,
+            "punteggio": 0.1876036673784256,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 400,
+            "punteggio": 0.15910251438617706,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 29.0
+      },
+      {
+        "id": 15,
+        "risposta": "Un lavoratore può maturare al massimo 10 scatti di anzianità triennali presso la stessa azienda.",
+        "articolo_dato": "31",
+        "articolo_atteso": "31",
+        "risposta_ok": true,
+        "articolo_ok": true,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 26,
+            "punteggio": 0.40528079867362976,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 30,
+            "punteggio": 0.3260044753551483,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 31,
+            "punteggio": 0.15715250372886658,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 283,
+            "punteggio": -0.042545344680547714,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 20.6
+      }
+    ]
+  },
+  "secondi": 483.4
+}

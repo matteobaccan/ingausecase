@@ -1,0 +1,897 @@
+{
+  "caso": "canale-http",
+  "versione": "0.52.0",
+  "inga": "inga 0.52.0",
+  "modello": "qwen3-4b",
+  "file_modello": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "sha256_modello": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "ctx": 4096,
+  "seed": 42,
+  "data": "2026-12-07T13:19:31Z",
+  "stato": "ok",
+  "voto": 1.0,
+  "voci": {
+    "qwen3-0.6b: generazione a d=512, attenzione f16 su quella per posizione": 0.9928355945050805,
+    "qwen3-0.6b: generazione a d=2048, attenzione f16 su quella per posizione": 1.0255751233613577,
+    "qwen3-0.6b: generazione a d=2048, split-KV su spento": 0.833758001680889,
+    "qwen3-0.6b: generazione a d=4096, split-KV su spento": 0.744560441168368,
+    "qwen3-0.6b: generazione bench, tok/s": 38.89001989819781,
+    "qwen3-0.6b: prompt bench, tok/s": 172.76528187066052,
+    "qwen3-0.6b: generazione bench_d, tok/s": 34.49484490734954,
+    "qwen3-0.6b: generazione bench_d su bench": 0.8869845013616992,
+    "qwen3-0.6b: prompt bench_d, tok/s": 149.29086217264071,
+    "qwen3-0.6b: generazione bench_t, tok/s": 41.30545798960576,
+    "qwen3-0.6b: generazione bench_t su bench": 1.0621094588722464,
+    "qwen3-0.6b: prompt bench_t, tok/s": 164.54825733090965,
+    "qwen3-0.6b: generazione run, tok/s": 37.96666666666667,
+    "qwen3-0.6b: generazione run su bench": 0.9762573216998038,
+    "qwen3-0.6b: prompt run, tok/s": 169.5666666666667,
+    "qwen3-0.6b: generazione run_corto, tok/s": 45.300000000000004,
+    "qwen3-0.6b: generazione run_corto su bench": 1.1648232661896694,
+    "qwen3-0.6b: prompt run_corto, tok/s": 157.03333333333333,
+    "qwen3-0.6b: generazione api, tok/s": 47.2875913959029,
+    "qwen3-0.6b: generazione api su bench": 1.2159312728480822,
+    "qwen3-0.6b: generazione api, il motore, tok/s": 47.696851091684586,
+    "qwen3-0.6b: generazione api, il motore su bench": 1.2264547875403606,
+    "qwen3-0.6b: prompt api, tok/s": 170.88042215292867,
+    "qwen3-0.6b: generazione stream, tok/s": 47.33786736073308,
+    "qwen3-0.6b: generazione stream su bench": 1.217224045774447,
+    "qwen3-0.6b: generazione stream, il motore, tok/s": 47.71265630499093,
+    "qwen3-0.6b: generazione stream, il motore su bench": 1.2268611954914934,
+    "qwen3-0.6b: prompt stream, tok/s": 171.4796324723754,
+    "qwen3-0.6b: generazione stream_meno, tok/s": 47.831755897953975,
+    "qwen3-0.6b: generazione stream_meno su bench": 1.2299236673872347,
+    "qwen3-0.6b: generazione stream_meno, il motore, tok/s": 48.2005035009025,
+    "qwen3-0.6b: generazione stream_meno, il motore su bench": 1.2394054728456476,
+    "qwen3-0.6b: prompt stream_meno, tok/s": 171.1810819319478,
+    "qwen3-4b: generazione a d=512, attenzione f16 su quella per posizione": 1.0171216201428182,
+    "qwen3-4b: generazione a d=2048, attenzione f16 su quella per posizione": 1.0056384825278306,
+    "qwen3-4b: generazione a d=2048, split-KV su spento": 0.9564389660704463,
+    "qwen3-4b: generazione bench, tok/s": 9.512561249339074,
+    "qwen3-4b: prompt bench, tok/s": 42.29464371160956,
+    "qwen3-4b: generazione bench_d, tok/s": 8.798980321650257,
+    "qwen3-4b: generazione bench_d su bench": 0.9249854051937488,
+    "qwen3-4b: prompt bench_d, tok/s": 38.35625482564799,
+    "qwen3-4b: generazione bench_t, tok/s": 9.968389323856426,
+    "qwen3-4b: generazione bench_t su bench": 1.0479185429212372,
+    "qwen3-4b: prompt bench_t, tok/s": 40.3674852387326,
+    "qwen3-4b: generazione run, tok/s": 9.166666666666666,
+    "qwen3-4b: generazione run su bench": 0.9636381229401871,
+    "qwen3-4b: prompt run, tok/s": 41.6,
+    "qwen3-4b: generazione run_corto, tok/s": 9.799999999999999,
+    "qwen3-4b: generazione run_corto su bench": 1.030216756888782,
+    "qwen3-4b: prompt run_corto, tok/s": 37.53333333333333,
+    "qwen3-4b: generazione api, tok/s": 8.954190071355065,
+    "qwen3-4b: generazione api su bench": 0.9413016995793005,
+    "qwen3-4b: generazione api, il motore, tok/s": 9.025678651906345,
+    "qwen3-4b: generazione api, il motore su bench": 0.9488168764782926,
+    "qwen3-4b: prompt api, tok/s": 41.612643943247924,
+    "qwen3-4b: generazione stream, tok/s": 8.858258280453782,
+    "qwen3-4b: generazione stream su bench": 0.9312169507522748,
+    "qwen3-4b: generazione stream, il motore, tok/s": 8.928352286496342,
+    "qwen3-4b: generazione stream, il motore su bench": 0.9385855241790614,
+    "qwen3-4b: prompt stream, tok/s": 41.52505665466189,
+    "qwen3-4b: generazione stream_meno, tok/s": 9.429218266366158,
+    "qwen3-4b: generazione stream_meno su bench": 0.991238639017572,
+    "qwen3-4b: generazione stream_meno, il motore, tok/s": 9.503955419772213,
+    "qwen3-4b: generazione stream_meno, il motore su bench": 0.9990953194054378,
+    "qwen3-4b: prompt stream_meno, tok/s": 41.63523368437463
+  },
+  "dettagli": {
+    "modelli": {
+      "qwen3-0.6b": {
+        "giri": [
+          {
+            "bench": {
+              "pp": 172.60780326294199,
+              "tg": 39.89878757353533,
+              "picco_mib": 1058.2
+            },
+            "bench_d": {
+              "pp": 149.03033754345705,
+              "tg": 35.78976639152134,
+              "picco_mib": 1092.2
+            },
+            "bench_t": {
+              "pp": 164.76924629749448,
+              "tg": 43.59279623293451,
+              "picco_mib": 1058.1
+            },
+            "run": {
+              "pp": 168.3,
+              "tg": 38.9,
+              "token_prompt": 508,
+              "token_generati": 128,
+              "picco_mib": 962.6
+            },
+            "run_corto": {
+              "pp": 156.7,
+              "tg": 41.6,
+              "token_prompt": 59,
+              "token_generati": 128,
+              "picco_mib": 927.3
+            },
+            "api": {
+              "pp": 168.97968613343454,
+              "tg": 48.2569036623706,
+              "token_prompt": 512,
+              "token_generati": 128,
+              "secondi": 5.662,
+              "picco_mib": 1030.0,
+              "tg_motore": 48.679223406931776,
+              "pp_motore": 167.10439839958556,
+              "ttft_ms_motore": 3029.95
+            },
+            "stream": {
+              "pp": 171.19844132486202,
+              "tg": 48.515803785661,
+              "token_prompt": 512,
+              "token_generati": 128,
+              "ttft": 2.991,
+              "secondi": 5.608,
+              "pezzi": 128,
+              "picco_mib": 1039.5,
+              "tg_motore": 48.88093712473545,
+              "pp_motore": 169.37460390045928,
+              "ttft_ms_motore": 2989.827
+            },
+            "stream_meno": {
+              "pp": 170.69867374908617,
+              "tg": 48.241951513658954,
+              "token_prompt": 512,
+              "token_generati": 128,
+              "ttft": 2.999,
+              "secondi": 5.632,
+              "pezzi": 128,
+              "picco_mib": 1039.5,
+              "tg_motore": 48.61971609657069,
+              "pp_motore": 168.8418881893206,
+              "ttft_ms_motore": 2998.703
+            }
+          },
+          {
+            "bench_d": {
+              "pp": 149.60908143441048,
+              "tg": 33.07782795827846,
+              "picco_mib": 1092.2
+            },
+            "bench_t": {
+              "pp": 166.54835693777548,
+              "tg": 39.67406032382539,
+              "picco_mib": 1058.0
+            },
+            "run": {
+              "pp": 169.8,
+              "tg": 37.0,
+              "token_prompt": 506,
+              "token_generati": 128,
+              "picco_mib": 965.1
+            },
+            "run_corto": {
+              "pp": 159.0,
+              "tg": 46.0,
+              "token_prompt": 59,
+              "token_generati": 128,
+              "picco_mib": 928.1
+            },
+            "api": {
+              "pp": 172.3384605714946,
+              "tg": 46.44410290995219,
+              "token_prompt": 510,
+              "token_generati": 128,
+              "secondi": 5.694,
+              "picco_mib": 1030.0,
+              "tg_motore": 46.830869931278905,
+              "pp_motore": 170.75796547167155,
+              "ttft_ms_motore": 2959.293
+            },
+            "stream": {
+              "pp": 172.05810241395915,
+              "tg": 45.11539313480236,
+              "token_prompt": 510,
+              "token_generati": 128,
+              "ttft": 2.964,
+              "secondi": 5.779,
+              "pezzi": 128,
+              "picco_mib": 1039.5,
+              "tg_motore": 45.4813804703886,
+              "pp_motore": 170.52290846842823,
+              "ttft_ms_motore": 2963.308
+            },
+            "stream_meno": {
+              "pp": 172.0706650589661,
+              "tg": 46.357729667130336,
+              "token_prompt": 510,
+              "token_generati": 128,
+              "ttft": 2.964,
+              "secondi": 5.703,
+              "pezzi": 128,
+              "picco_mib": 1030.0,
+              "tg_motore": 46.71813436853371,
+              "pp_motore": 170.59494918601587,
+              "ttft_ms_motore": 2963.102
+            },
+            "bench": {
+              "pp": 171.99971098136066,
+              "tg": 38.38524780459489,
+              "picco_mib": 1058.4
+            }
+          },
+          {
+            "bench_t": {
+              "pp": 162.327168757459,
+              "tg": 40.64951741205739,
+              "picco_mib": 1058.2
+            },
+            "run": {
+              "pp": 170.6,
+              "tg": 38.0,
+              "token_prompt": 508,
+              "token_generati": 128,
+              "picco_mib": 960.8
+            },
+            "run_corto": {
+              "pp": 155.4,
+              "tg": 48.3,
+              "token_prompt": 60,
+              "token_generati": 128,
+              "picco_mib": 927.4
+            },
+            "api": {
+              "pp": 171.32311975385687,
+              "tg": 47.161767615385926,
+              "token_prompt": 512,
+              "token_generati": 128,
+              "secondi": 5.681,
+              "picco_mib": 1039.5,
+              "tg_motore": 47.5804599368431,
+              "pp_motore": 169.77132415086095,
+              "ttft_ms_motore": 2988.505
+            },
+            "stream": {
+              "pp": 171.18235367830502,
+              "tg": 48.38240516173588,
+              "token_prompt": 512,
+              "token_generati": 128,
+              "ttft": 2.991,
+              "secondi": 5.616,
+              "pezzi": 128,
+              "picco_mib": 1030.0,
+              "tg_motore": 48.775651319848734,
+              "pp_motore": 169.65615933423842,
+              "ttft_ms_motore": 2990.166
+            },
+            "stream_meno": {
+              "pp": 170.77390698779118,
+              "tg": 48.895586513072644,
+              "token_prompt": 512,
+              "token_generati": 128,
+              "ttft": 2.998,
+              "secondi": 5.595,
+              "pezzi": 128,
+              "picco_mib": 1030.0,
+              "tg_motore": 49.26366003760309,
+              "pp_motore": 169.3457497739499,
+              "ttft_ms_motore": 2996.22
+            },
+            "bench": {
+              "pp": 173.68833136767896,
+              "tg": 38.3860243164632,
+              "picco_mib": 1058.3
+            },
+            "bench_d": {
+              "pp": 149.2331675400546,
+              "tg": 34.61694037224881,
+              "picco_mib": 1092.1
+            }
+          }
+        ],
+        "medie": {
+          "bench": {
+            "pp": 172.76528187066052,
+            "tg": 38.89001989819781,
+            "tg_motore": null,
+            "pp_motore": null,
+            "picco_mib": 1058.3
+          },
+          "bench_d": {
+            "pp": 149.29086217264071,
+            "tg": 34.49484490734954,
+            "tg_motore": null,
+            "pp_motore": null,
+            "picco_mib": 1092.1666666666667
+          },
+          "bench_t": {
+            "pp": 164.54825733090965,
+            "tg": 41.30545798960576,
+            "tg_motore": null,
+            "pp_motore": null,
+            "picco_mib": 1058.1000000000001
+          },
+          "run": {
+            "pp": 169.5666666666667,
+            "tg": 37.96666666666667,
+            "tg_motore": null,
+            "pp_motore": null,
+            "picco_mib": 962.8333333333334
+          },
+          "run_corto": {
+            "pp": 157.03333333333333,
+            "tg": 45.300000000000004,
+            "tg_motore": null,
+            "pp_motore": null,
+            "picco_mib": 927.6
+          },
+          "api": {
+            "pp": 170.88042215292867,
+            "tg": 47.2875913959029,
+            "tg_motore": 47.696851091684586,
+            "pp_motore": 169.211229340706,
+            "picco_mib": 1033.1666666666667
+          },
+          "stream": {
+            "pp": 171.4796324723754,
+            "tg": 47.33786736073308,
+            "tg_motore": 47.71265630499093,
+            "pp_motore": 169.85122390104198,
+            "picco_mib": 1036.3333333333333
+          },
+          "stream_meno": {
+            "pp": 171.1810819319478,
+            "tg": 47.831755897953975,
+            "tg_motore": 48.2005035009025,
+            "pp_motore": 169.5941957164288,
+            "picco_mib": 1033.1666666666667
+          }
+        },
+        "frasi": 33,
+        "threads_decode_meno": "3",
+        "profili": {
+          "0": {
+            "tg": 39.25997582129608,
+            "profile": {
+              "ns_per_token": 25471233.2109375,
+              "ops": [
+                {
+                  "op": "matmul Q8_0",
+                  "calls_per_token": 57.0,
+                  "ns_per_token": 11910717.015625
+                },
+                {
+                  "op": "matmul_swiglu Q8_0",
+                  "calls_per_token": 28.0,
+                  "ns_per_token": 6970638.953125
+                },
+                {
+                  "op": "matmuls Q8_0",
+                  "calls_per_token": 28.0,
+                  "ns_per_token": 4574374.0078125
+                },
+                {
+                  "op": "attention",
+                  "calls_per_token": 28.0,
+                  "ns_per_token": 1067716.671875
+                },
+                {
+                  "op": "rms_norm",
+                  "calls_per_token": 113.0,
+                  "ns_per_token": 221383.8828125
+                },
+                {
+                  "op": "rope",
+                  "calls_per_token": 56.0,
+                  "ns_per_token": 47373.1796875
+                },
+                {
+                  "op": "add",
+                  "calls_per_token": 56.0,
+                  "ns_per_token": 11347.734375
+                },
+                {
+                  "op": "get_rows",
+                  "calls_per_token": 1.0,
+                  "ns_per_token": 2694.796875
+                }
+              ],
+              "outside_ns_per_token": 664986.96875,
+              "pool_jobs_per_token": 141.0,
+              "pool_start_ns_per_token": 20481.5078125,
+              "pool_wait_ns_per_token": 170141.7109375
+            }
+          },
+          "512": {
+            "tg": 35.35024181262487,
+            "profile": {
+              "ns_per_token": 28288349.6328125,
+              "ops": [
+                {
+                  "op": "matmul Q8_0",
+                  "calls_per_token": 57.0,
+                  "ns_per_token": 11518832.5234375
+                },
+                {
+                  "op": "matmul_swiglu Q8_0",
+                  "calls_per_token": 28.0,
+                  "ns_per_token": 6753035.5
+                },
+                {
+                  "op": "attention",
+                  "calls_per_token": 28.0,
+                  "ns_per_token": 4613207.421875
+                },
+                {
+                  "op": "matmuls Q8_0",
+                  "calls_per_token": 28.0,
+                  "ns_per_token": 4425309.984375
+                },
+                {
+                  "op": "rms_norm",
+                  "calls_per_token": 113.0,
+                  "ns_per_token": 231012.2734375
+                },
+                {
+                  "op": "rope",
+                  "calls_per_token": 56.0,
+                  "ns_per_token": 56120.375
+                },
+                {
+                  "op": "add",
+                  "calls_per_token": 56.0,
+                  "ns_per_token": 13515.8125
+                },
+                {
+                  "op": "get_rows",
+                  "calls_per_token": 1.0,
+                  "ns_per_token": 2011.34375
+                }
+              ],
+              "outside_ns_per_token": 675304.3984375,
+              "pool_jobs_per_token": 197.0,
+              "pool_start_ns_per_token": 28786.0234375,
+              "pool_wait_ns_per_token": 226625.4140625
+            }
+          }
+        },
+        "ab_attn_f16": {
+          "512": {
+            "f16": 35.48379409127035,
+            "copia": 35.73984886083652,
+            "f16_su_copia": 0.9928355945050805
+          },
+          "2048": {
+            "f16": 25.018237716152917,
+            "copia": 24.394349225393437,
+            "f16_su_copia": 1.0255751233613577
+          }
+        },
+        "ab_attn_split": {
+          "2048": {
+            "spento": 25.2524285960367,
+            "split": 21.054414403820896,
+            "split_su_spento": 0.833758001680889
+          },
+          "4096": {
+            "spento": 18.863339975803967,
+            "split": 14.044896734293513,
+            "split_su_spento": 0.744560441168368
+          }
+        }
+      },
+      "qwen3-4b": {
+        "giri": [
+          {
+            "bench": {
+              "pp": 41.82155243555675,
+              "tg": 8.330470509111604,
+              "picco_mib": 2881.4
+            },
+            "bench_d": {
+              "pp": 38.16794285211603,
+              "tg": 8.283711329449957,
+              "picco_mib": 2919.8
+            },
+            "bench_t": {
+              "pp": 40.15986955390396,
+              "tg": 9.55403793826211,
+              "picco_mib": 2881.2
+            },
+            "run": {
+              "pp": 41.4,
+              "tg": 8.9,
+              "token_prompt": 508,
+              "token_generati": 128,
+              "picco_mib": 2893.3
+            },
+            "run_corto": {
+              "pp": 37.0,
+              "tg": 9.4,
+              "token_prompt": 59,
+              "token_generati": 128,
+              "picco_mib": 2785.8
+            },
+            "api": {
+              "pp": 41.68073459833269,
+              "tg": 8.15393856886722,
+              "token_prompt": 508,
+              "token_generati": 128,
+              "secondi": 27.763,
+              "picco_mib": 2975.5,
+              "tg_motore": 8.218981128171539,
+              "pp_motore": 41.19487116225593,
+              "ttft_ms_motore": 12187.885
+            },
+            "stream": {
+              "pp": 41.48888510611862,
+              "tg": 8.214350354939874,
+              "token_prompt": 508,
+              "token_generati": 128,
+              "ttft": 12.244,
+              "secondi": 27.705,
+              "pezzi": 128,
+              "picco_mib": 2975.5,
+              "tg_motore": 8.279329440179998,
+              "pp_motore": 41.008818061448586,
+              "ttft_ms_motore": 12243.397
+            },
+            "stream_meno": {
+              "pp": 41.459174228303844,
+              "tg": 8.664985283447665,
+              "token_prompt": 508,
+              "token_generati": 128,
+              "ttft": 12.253,
+              "secondi": 26.91,
+              "pezzi": 128,
+              "picco_mib": 2975.5,
+              "tg_motore": 8.733623892207468,
+              "pp_motore": 40.97921436631913,
+              "ttft_ms_motore": 12252.199
+            }
+          },
+          {
+            "bench_d": {
+              "pp": 38.30641702577695,
+              "tg": 8.93314533544794,
+              "picco_mib": 2919.8
+            },
+            "bench_t": {
+              "pp": 40.32423986936747,
+              "tg": 9.829270572335755,
+              "picco_mib": 2881.2
+            },
+            "run": {
+              "pp": 41.8,
+              "tg": 9.3,
+              "token_prompt": 506,
+              "token_generati": 128,
+              "picco_mib": 2897.5
+            },
+            "run_corto": {
+              "pp": 37.8,
+              "tg": 10.1,
+              "token_prompt": 59,
+              "token_generati": 128,
+              "picco_mib": 2786.0
+            },
+            "api": {
+              "pp": 41.66511245916139,
+              "tg": 9.288407356251675,
+              "token_prompt": 506,
+              "token_generati": 128,
+              "secondi": 25.817,
+              "picco_mib": 2975.5,
+              "tg_motore": 9.362512284771803,
+              "pp_motore": 41.25891031194752,
+              "ttft_ms_motore": 12144.453
+            },
+            "stream": {
+              "pp": 41.33857809892808,
+              "tg": 9.204259898781332,
+              "token_prompt": 506,
+              "token_generati": 128,
+              "ttft": 12.24,
+              "secondi": 26.038,
+              "pezzi": 128,
+              "picco_mib": 2985.0,
+              "tg_motore": 9.27711616706353,
+              "pp_motore": 40.938170121457105,
+              "ttft_ms_motore": 12239.657
+            },
+            "stream_meno": {
+              "pp": 41.581044202128545,
+              "tg": 9.691514523215037,
+              "token_prompt": 506,
+              "token_generati": 128,
+              "ttft": 12.169,
+              "secondi": 25.273,
+              "pezzi": 128,
+              "picco_mib": 2994.5,
+              "tg_motore": 9.768463157689741,
+              "pp_motore": 41.17902094033157,
+              "ttft_ms_motore": 12168.1
+            },
+            "bench": {
+              "pp": 42.515051421180374,
+              "tg": 10.38596397460581,
+              "picco_mib": 2881.2
+            }
+          },
+          {
+            "bench_t": {
+              "pp": 40.618346292926375,
+              "tg": 10.521859460971415,
+              "picco_mib": 2881.4
+            },
+            "run": {
+              "pp": 41.6,
+              "tg": 9.3,
+              "token_prompt": 508,
+              "token_generati": 128,
+              "picco_mib": 2893.5
+            },
+            "run_corto": {
+              "pp": 37.8,
+              "tg": 9.9,
+              "token_prompt": 60,
+              "token_generati": 128,
+              "picco_mib": 2785.7
+            },
+            "api": {
+              "pp": 41.4920847722497,
+              "tg": 9.420224288946299,
+              "token_prompt": 508,
+              "token_generati": 128,
+              "secondi": 25.725,
+              "picco_mib": 2975.5,
+              "tg_motore": 9.495542542775693,
+              "pp_motore": 41.089220997810095,
+              "ttft_ms_motore": 12243.299
+            },
+            "stream": {
+              "pp": 41.74770675893897,
+              "tg": 9.156164587640138,
+              "token_prompt": 508,
+              "token_generati": 128,
+              "ttft": 12.168,
+              "secondi": 26.039,
+              "pezzi": 128,
+              "picco_mib": 2975.5,
+              "tg_motore": 9.228611252245496,
+              "pp_motore": 41.34610540690559,
+              "ttft_ms_motore": 12167.531
+            },
+            "stream_meno": {
+              "pp": 41.865482622691495,
+              "tg": 9.931154992435772,
+              "token_prompt": 508,
+              "token_generati": 128,
+              "ttft": 12.134,
+              "secondi": 24.922,
+              "pezzi": 128,
+              "picco_mib": 2975.5,
+              "tg_motore": 10.009779209419428,
+              "pp_motore": 41.46380069403841,
+              "ttft_ms_motore": 12133.199
+            },
+            "bench": {
+              "pp": 42.547327278091565,
+              "tg": 9.821249264299809,
+              "picco_mib": 2881.3
+            },
+            "bench_d": {
+              "pp": 38.59440459905097,
+              "tg": 9.180084300052874,
+              "picco_mib": 2919.7
+            }
+          }
+        ],
+        "medie": {
+          "bench": {
+            "pp": 42.29464371160956,
+            "tg": 9.512561249339074,
+            "tg_motore": null,
+            "pp_motore": null,
+            "picco_mib": 2881.2999999999997
+          },
+          "bench_d": {
+            "pp": 38.35625482564799,
+            "tg": 8.798980321650257,
+            "tg_motore": null,
+            "pp_motore": null,
+            "picco_mib": 2919.7666666666664
+          },
+          "bench_t": {
+            "pp": 40.3674852387326,
+            "tg": 9.968389323856426,
+            "tg_motore": null,
+            "pp_motore": null,
+            "picco_mib": 2881.2666666666664
+          },
+          "run": {
+            "pp": 41.6,
+            "tg": 9.166666666666666,
+            "tg_motore": null,
+            "pp_motore": null,
+            "picco_mib": 2894.7666666666664
+          },
+          "run_corto": {
+            "pp": 37.53333333333333,
+            "tg": 9.799999999999999,
+            "tg_motore": null,
+            "pp_motore": null,
+            "picco_mib": 2785.8333333333335
+          },
+          "api": {
+            "pp": 41.612643943247924,
+            "tg": 8.954190071355065,
+            "tg_motore": 9.025678651906345,
+            "pp_motore": 41.181000824004514,
+            "picco_mib": 2975.5
+          },
+          "stream": {
+            "pp": 41.52505665466189,
+            "tg": 8.858258280453782,
+            "tg_motore": 8.928352286496342,
+            "pp_motore": 41.09769786327043,
+            "picco_mib": 2978.6666666666665
+          },
+          "stream_meno": {
+            "pp": 41.63523368437463,
+            "tg": 9.429218266366158,
+            "tg_motore": 9.503955419772213,
+            "pp_motore": 41.20734533356303,
+            "picco_mib": 2981.8333333333335
+          }
+        },
+        "frasi": 33,
+        "threads_decode_meno": "3",
+        "profili": {
+          "0": {
+            "tg": 10.012127016765625,
+            "profile": {
+              "ns_per_token": 99878876.71875,
+              "ops": [
+                {
+                  "op": "matmul_swiglu Q4_K",
+                  "calls_per_token": 36.0,
+                  "ns_per_token": 41060070.046875
+                },
+                {
+                  "op": "matmul Q6_K",
+                  "calls_per_token": 19.0,
+                  "ns_per_token": 23050983.9140625
+                },
+                {
+                  "op": "matmul Q4_K",
+                  "calls_per_token": 54.0,
+                  "ns_per_token": 18955568.90625
+                },
+                {
+                  "op": "matmuls mixed",
+                  "calls_per_token": 18.0,
+                  "ns_per_token": 6692917.546875
+                },
+                {
+                  "op": "matmuls Q4_K",
+                  "calls_per_token": 18.0,
+                  "ns_per_token": 6486635.46875
+                },
+                {
+                  "op": "attention",
+                  "calls_per_token": 36.0,
+                  "ns_per_token": 1790655.390625
+                },
+                {
+                  "op": "rms_norm",
+                  "calls_per_token": 145.0,
+                  "ns_per_token": 537369.8828125
+                },
+                {
+                  "op": "rope",
+                  "calls_per_token": 72.0,
+                  "ns_per_token": 107301.78125
+                },
+                {
+                  "op": "add",
+                  "calls_per_token": 72.0,
+                  "ns_per_token": 32726.8515625
+                },
+                {
+                  "op": "get_rows",
+                  "calls_per_token": 1.0,
+                  "ns_per_token": 4452.2265625
+                }
+              ],
+              "outside_ns_per_token": 1160194.703125,
+              "pool_jobs_per_token": 181.0,
+              "pool_start_ns_per_token": 28605.0859375,
+              "pool_wait_ns_per_token": 295810.546875
+            }
+          },
+          "512": {
+            "tg": 9.22591606780476,
+            "profile": {
+              "ns_per_token": 108390320.5546875,
+              "ops": [
+                {
+                  "op": "matmul_swiglu Q4_K",
+                  "calls_per_token": 36.0,
+                  "ns_per_token": 41339607.7109375
+                },
+                {
+                  "op": "matmul Q6_K",
+                  "calls_per_token": 19.0,
+                  "ns_per_token": 23628112.2734375
+                },
+                {
+                  "op": "matmul Q4_K",
+                  "calls_per_token": 54.0,
+                  "ns_per_token": 19035157.375
+                },
+                {
+                  "op": "attention",
+                  "calls_per_token": 36.0,
+                  "ns_per_token": 9232816.9765625
+                },
+                {
+                  "op": "matmuls mixed",
+                  "calls_per_token": 18.0,
+                  "ns_per_token": 6789620.6171875
+                },
+                {
+                  "op": "matmuls Q4_K",
+                  "calls_per_token": 18.0,
+                  "ns_per_token": 6524579.1171875
+                },
+                {
+                  "op": "rms_norm",
+                  "calls_per_token": 145.0,
+                  "ns_per_token": 540487.53125
+                },
+                {
+                  "op": "rope",
+                  "calls_per_token": 72.0,
+                  "ns_per_token": 131143.46875
+                },
+                {
+                  "op": "add",
+                  "calls_per_token": 72.0,
+                  "ns_per_token": 48631.8515625
+                },
+                {
+                  "op": "get_rows",
+                  "calls_per_token": 1.0,
+                  "ns_per_token": 4623.484375
+                }
+              ],
+              "outside_ns_per_token": 1115540.1484375,
+              "pool_jobs_per_token": 253.0,
+              "pool_start_ns_per_token": 34933.90625,
+              "pool_wait_ns_per_token": 328804.375
+            }
+          }
+        },
+        "ab_attn_f16": {
+          "512": {
+            "f16": 9.462142223398802,
+            "copia": 9.302862151401506,
+            "f16_su_copia": 1.0171216201428182
+          },
+          "2048": {
+            "f16": 7.8084137010176535,
+            "copia": 7.7646329537727885,
+            "f16_su_copia": 1.0056384825278306
+          }
+        },
+        "ab_attn_split": {
+          "2048": {
+            "spento": 7.775850162746719,
+            "split": 7.437126089976184,
+            "split_su_spento": 0.9564389660704463
+          }
+        }
+      }
+    },
+    "cpu": 4
+  },
+  "secondi": 2314.7
+}

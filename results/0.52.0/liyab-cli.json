@@ -1,0 +1,256 @@
+{
+  "caso": "liyab-cli",
+  "versione": "0.52.0",
+  "inga": "inga 0.52.0",
+  "modello": "qwen3-4b",
+  "file_modello": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "sha256_modello": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "ctx": 4096,
+  "seed": 42,
+  "data": "2026-12-07T13:19:49Z",
+  "stato": "ok",
+  "voto": 2.735225427086692,
+  "voci": {
+    "lettura del prompt (~512 token), Inga su Liyab": 4.0692536510882755,
+    "generazione (128 token), Inga su Liyab senza bozze": 1.401197203085109,
+    "generazione (128 token), Inga su Liyab con le sue bozze": 1.427465886014034,
+    "generazione, Inga (tok/s)": 10.757215012548892,
+    "generazione, Liyab senza bozze (tok/s)": 7.677159923573939,
+    "generazione, Liyab con le sue bozze (tok/s)": 7.535882375856045,
+    "picco di memoria residente, Inga (MiB)": 2790.2,
+    "picco di memoria residente, Liyab (MiB)": 2506.4,
+    "picco di memoria, Inga su Liyab": 1.1132301308649855
+  },
+  "dettagli": {
+    "inga": {
+      "pp": 90.74469394872467,
+      "tg": 10.757215012548892,
+      "picco_mib": 2790.2,
+      "righe": [
+        {
+          "build_version": "0.52.0",
+          "backends": "CPU",
+          "gpu_device": null,
+          "n_gpu_layers": 0,
+          "cpu_isa": "AVX-512",
+          "model_filename": "/home/runner/iuc-cache/models/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+          "model_type": "qwen3 4B Q4_K - Medium",
+          "model_size": 2491323904,
+          "model_n_params": 4022468096,
+          "n_threads": 4,
+          "type_k": "q8_0",
+          "type_v": "q8_0",
+          "n_prompt": 512,
+          "n_gen": 0,
+          "n_depth": 0,
+          "avg_ns": 5662321565,
+          "stddev_ns": 422170149,
+          "avg_ts": 90.74469394872467,
+          "stddev_ts": 6.486622413332786,
+          "samples_ns": [
+            6149780889,
+            5414694365,
+            5422489442
+          ],
+          "samples_ts": [
+            83.25499871317449,
+            94.5575069406526,
+            94.42157619234698
+          ],
+          "ttft_p50_ms": 5422.732985,
+          "ttft_p95_ms": 6150.0456,
+          "ttft_mean_ms": 5662.600219666667,
+          "samples_ttft_ms": [
+            6150.0456,
+            5415.022074,
+            5422.732985
+          ],
+          "load": {
+            "whose": "process",
+            "seconds": 16.99,
+            "interval_ms": 200,
+            "samples": 85,
+            "gpu": null,
+            "gpu_not_measured": null,
+            "cpu": {
+              "run_threads": 4,
+              "logical_cpus": 4,
+              "process_threads": 3.81,
+              "machine_pct": 99.6,
+              "machine_peak_pct": 100.0
+            },
+            "disk": {
+              "read_mib_s": 0.0,
+              "write_mib_s": 6.4,
+              "busy_pct": 0.2,
+              "busy_peak_pct": 8.0
+            },
+            "disk_not_measured": null,
+            "network": {
+              "rx_mib_s": 0.0,
+              "tx_mib_s": 0.0,
+              "busy_pct": null
+            },
+            "network_not_measured": null,
+            "limit": "cpu",
+            "order_broken": false,
+            "unjudged": [
+              "network"
+            ],
+            "too_short": false,
+            "verdict": "CPU-bound; the network not judged (link speed not known)"
+          }
+        },
+        {
+          "build_version": "0.52.0",
+          "backends": "CPU",
+          "gpu_device": null,
+          "n_gpu_layers": 0,
+          "cpu_isa": "AVX-512",
+          "model_filename": "/home/runner/iuc-cache/models/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+          "model_type": "qwen3 4B Q4_K - Medium",
+          "model_size": 2491323904,
+          "model_n_params": 4022468096,
+          "n_threads": 2,
+          "type_k": "q8_0",
+          "type_v": "q8_0",
+          "n_prompt": 0,
+          "n_gen": 128,
+          "n_depth": 0,
+          "avg_ns": 11899027186,
+          "stddev_ns": 25567294,
+          "avg_ts": 10.757215012548892,
+          "stddev_ts": 0.023108654667105457,
+          "samples_ns": [
+            11897200884,
+            11925458664,
+            11874422011
+          ],
+          "samples_ts": [
+            10.75883321194831,
+            10.733339790644717,
+            10.779472035053647
+          ],
+          "load": {
+            "whose": "process",
+            "seconds": 35.698,
+            "interval_ms": 200,
+            "samples": 180,
+            "gpu": null,
+            "gpu_not_measured": null,
+            "cpu": {
+              "run_threads": 2,
+              "logical_cpus": 4,
+              "process_threads": 2.0,
+              "machine_pct": 50.9,
+              "machine_peak_pct": 66.3
+            },
+            "disk": {
+              "read_mib_s": 0.0,
+              "write_mib_s": 20.9,
+              "busy_pct": 5.4,
+              "busy_peak_pct": 98.9
+            },
+            "disk_not_measured": null,
+            "network": {
+              "rx_mib_s": 0.0,
+              "tx_mib_s": 0.0,
+              "busy_pct": null
+            },
+            "network_not_measured": null,
+            "limit": "cpu",
+            "order_broken": false,
+            "unjudged": [
+              "network"
+            ],
+            "too_short": false,
+            "verdict": "CPU-bound; the network not judged (link speed not known)"
+          }
+        }
+      ]
+    },
+    "liyab": {
+      "pp": 22.28813606498623,
+      "tg": 7.535882375856045,
+      "picco_mib": 2508.3,
+      "prove": [
+        {
+          "token_prompt": 506,
+          "token_generati": 128,
+          "picco_mib": 2508.0,
+          "bozze": [
+            8,
+            0
+          ],
+          "pp": 22.210092020010503,
+          "tg": 7.547900940634868
+        },
+        {
+          "token_prompt": 508,
+          "token_generati": 128,
+          "picco_mib": 2508.1,
+          "bozze": [
+            8,
+            0
+          ],
+          "pp": 22.26151389162289,
+          "tg": 7.523550044551856
+        },
+        {
+          "token_prompt": 508,
+          "token_generati": 128,
+          "picco_mib": 2508.3,
+          "bozze": [
+            8,
+            0
+          ],
+          "pp": 22.392802283325285,
+          "tg": 7.536196142381413
+        }
+      ]
+    },
+    "liyab_senza_bozze": {
+      "pp": 22.300082946280835,
+      "tg": 7.677159923573939,
+      "picco_mib": 2506.4,
+      "prove": [
+        {
+          "token_prompt": 506,
+          "token_generati": 128,
+          "picco_mib": 2506.4,
+          "bozze": [
+            0,
+            0
+          ],
+          "pp": 22.336018202177428,
+          "tg": 7.649256416988313
+        },
+        {
+          "token_prompt": 508,
+          "token_generati": 128,
+          "picco_mib": 2506.3,
+          "bozze": [
+            0,
+            0
+          ],
+          "pp": 22.231980563997336,
+          "tg": 7.664138848608576
+        },
+        {
+          "token_prompt": 508,
+          "token_generati": 128,
+          "picco_mib": 2506.4,
+          "bozze": [
+            0,
+            0
+          ],
+          "pp": 22.332250072667737,
+          "tg": 7.71808450512493
+        }
+      ]
+    },
+    "liyab_commit": "f187d3ecf950994755aafb94488c7b8fe90a15c8",
+    "cpu": 4
+  },
+  "secondi": 410.9
+}
