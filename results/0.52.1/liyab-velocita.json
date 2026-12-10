@@ -1,0 +1,65 @@
+{
+  "caso": "liyab-velocita",
+  "versione": "0.52.1",
+  "inga": "inga 0.52.1",
+  "modello": "qwen3-4b",
+  "file_modello": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "sha256_modello": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "ctx": 4096,
+  "seed": 42,
+  "data": "2026-12-10T18:20:38Z",
+  "secondi_avvio": 2.0,
+  "stato": "ok",
+  "voto": 2.8104628742792146,
+  "voci": {
+    "lettura del prompt (~512 token), Inga su Liyab": 4.280945921098078,
+    "generazione (128 token), Inga su Liyab": 1.3399798274603512,
+    "lettura del prompt, Inga (tok/s)": 96.54926503732018,
+    "lettura del prompt, Liyab (tok/s)": 22.553255008779683,
+    "generazione, Inga (tok/s)": 10.08737772703627,
+    "generazione, Liyab (tok/s)": 7.528007153775415,
+    "picco di memoria residente, Inga (MiB)": 2876.9,
+    "picco di memoria residente, Liyab (MiB)": 2508.3
+  },
+  "dettagli": {
+    "inga": {
+      "pp": 96.54926503732018,
+      "tg": 10.08737772703627,
+      "token_prompt": 508,
+      "prove": [
+        {
+          "token_prompt": 508,
+          "token_generati": 128,
+          "ttft": 5.267,
+          "secondi": 17.855,
+          "pp": 96.45660567843598,
+          "tg": 10.08861584046411
+        },
+        {
+          "token_prompt": 506,
+          "token_generati": 128,
+          "ttft": 5.209,
+          "secondi": 17.806,
+          "pp": 97.13670732522239,
+          "tg": 10.081997256802861
+        },
+        {
+          "token_prompt": 508,
+          "token_generati": 128,
+          "ttft": 5.289,
+          "secondi": 17.873,
+          "pp": 96.05448210830218,
+          "tg": 10.09152008384184
+        }
+      ],
+      "picco_rss_mib": 2876.9
+    },
+    "liyab": "f187d3ecf950994755aafb94488c7b8fe90a15c8",
+    "frasi": 33,
+    "token_generati": 128,
+    "ripetizioni": 3,
+    "cpu": 4,
+    "misura": "Inga: API in streaming; Liyab: statistiche di liyab-cli --json"
+  },
+  "secondi": 209.2
+}
