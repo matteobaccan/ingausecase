@@ -1,0 +1,1010 @@
+{
+  "caso": "tokensave",
+  "versione": "0.52.2",
+  "inga": "inga 0.52.2",
+  "modello": "qwen3-4b",
+  "file_modello": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "sha256_modello": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "ctx": 16384,
+  "seed": 42,
+  "data": "2026-12-12T18:18:01Z",
+  "secondi_avvio": 2.0,
+  "stato": "ok",
+  "voto": 0.5,
+  "voci": {
+    "giuste con tokensave": 0.5,
+    "giuste senza strumenti": 0.15,
+    "giuste con il codice nel prompt": 0.9,
+    "domande con almeno una chiamata a tokensave": 0.95,
+    "token del prompt per domanda, con tokensave su codice nel prompt": 0.7075689223057644,
+    "token generati per domanda, con tokensave su senza strumenti": 1.2947368421052632
+  },
+  "dettagli": {
+    "tokensave": "tokensave 7.16.0",
+    "progetto": {
+      "repo": "https://github.com/pallets/itsdangerous",
+      "tag": "2.2.0",
+      "commit": "096c8d42545d3b68ea21a4f890fb2b2d8979c0bd",
+      "licenza": "BSD-3-Clause",
+      "sorgenti": "src/itsdangerous"
+    },
+    "indice": {
+      "node_count": 377,
+      "edge_count": 324,
+      "file_count": 18,
+      "nodes_by_kind": {
+        "class": 29,
+        "use": 123,
+        "decorator": 32,
+        "function": 20,
+        "method": 98,
+        "const": 41,
+        "module": 16,
+        "file": 18
+      },
+      "edges_by_kind": {
+        "uses": 126,
+        "annotates": 32,
+        "extends": 18,
+        "calls": 148
+      },
+      "db_size_bytes": 1236992,
+      "last_updated": 1797099486,
+      "total_source_bytes": 63954,
+      "files_by_language": {
+        "Python": 15,
+        "TOML": 1,
+        "Batch": 1,
+        "Other": 1
+      },
+      "last_sync_at": 1797099486,
+      "last_full_sync_at": 1797099486,
+      "last_full_index_version": "7.16.0",
+      "last_sync_duration_ms": 65
+    },
+    "strumenti_offerti": [
+      "tokensave_search",
+      "tokensave_context",
+      "tokensave_callers",
+      "tokensave_callees",
+      "tokensave_impact",
+      "tokensave_status",
+      "tokensave_files",
+      "tokensave_str_replace",
+      "tokensave_multi_str_replace",
+      "tokensave_body",
+      "tokensave_read",
+      "tokensave_more"
+    ],
+    "per_domanda": {
+      "con tokensave": {
+        "token_prompt": 7058,
+        "token_generati": 123,
+        "secondi": 62.2,
+        "chiamate": 1.3,
+        "chiamate_rifiutate": 0.0
+      },
+      "senza strumenti": {
+        "token_prompt": 81,
+        "token_generati": 95,
+        "secondi": 10.1
+      },
+      "codice nel prompt": {
+        "token_prompt": 9975,
+        "token_generati": 52,
+        "secondi": 36.8
+      }
+    },
+    "nota": null,
+    "domande": 20,
+    "risposte": [
+      {
+        "id": "file-timestampsigner",
+        "con tokensave": {
+          "giusta": true,
+          "testo": "The file that defines the class `TimestampSigner` is `src/itsdangerous/timed.py`.",
+          "secondi": 282.0,
+          "token_prompt": 6981,
+          "token_generati": 55,
+          "token_in_cache": 6600,
+          "chiamate": [
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "query": "TimestampSigner",
+                "path_include": [
+                  "src"
+                ]
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": false,
+          "testo": "signer.py",
+          "secondi": 1.7,
+          "token_prompt": 84,
+          "token_generati": 3,
+          "token_in_cache": 47,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": true,
+          "testo": "The class `TimestampSigner` is defined in the file `src/itsdangerous/timed.py`.",
+          "secondi": 462.2,
+          "token_prompt": 9978,
+          "token_generati": 22,
+          "token_in_cache": 47,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "file-want-bytes",
+        "con tokensave": {
+          "giusta": true,
+          "testo": "src/itsdangerous/encoding.py",
+          "secondi": 18.9,
+          "token_prompt": 6778,
+          "token_generati": 40,
+          "token_in_cache": 6599,
+          "chiamate": [
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "query": "want_bytes",
+                "path_include": [
+                  "src"
+                ]
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": false,
+          "testo": "itsdangerous/__init__.py",
+          "secondi": 1.6,
+          "token_prompt": 83,
+          "token_generati": 7,
+          "token_in_cache": 68,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": true,
+          "testo": "encoding.py",
+          "secondi": 2.1,
+          "token_prompt": 9977,
+          "token_generati": 2,
+          "token_in_cache": 9962,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "file-compactjson",
+        "con tokensave": {
+          "giusta": true,
+          "testo": "src/itsdangerous/_json.py",
+          "secondi": 20.2,
+          "token_prompt": 6807,
+          "token_generati": 40,
+          "token_in_cache": 6600,
+          "chiamate": [
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "query": "_CompactJSON",
+                "path_include": [
+                  "src"
+                ]
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": false,
+          "testo": "signing.py",
+          "secondi": 1.1,
+          "token_prompt": 84,
+          "token_generati": 3,
+          "token_in_cache": 68,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": true,
+          "testo": "The class `_CompactJSON` is defined in the file `src/itsdangerous/_json.py`.",
+          "secondi": 6.7,
+          "token_prompt": 9978,
+          "token_generati": 21,
+          "token_in_cache": 9962,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "base64-decode-errore",
+        "con tokensave": {
+          "giusta": false,
+          "testo": "The `base64_decode` function is located in `src/itsdangerous/encoding.py`. However, the provided information does not specify the exception raised when invalid base64 input is provided. To determine the exact exception, further inspection of the function's implementation in `encoding.py` is required.",
+          "secondi": 33.9,
+          "token_prompt": 6822,
+          "token_generati": 106,
+          "token_in_cache": 6601,
+          "chiamate": [
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "query": "base64_decode",
+                "path_include": [
+                  "src"
+                ],
+                "path_exclude": [
+                  "tests",
+                  "docs"
+                ]
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": false,
+          "testo": "The `base64_decode` function in `itsdangerous` raises a `Base64DecodeError` when the input is not valid base64.\n\nThis exception is defined in the file `itsdangerous/sig.py`, within the `Base64DecodeError` class.",
+          "secondi": 6.8,
+          "token_prompt": 85,
+          "token_generati": 59,
+          "token_in_cache": 62,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": true,
+          "testo": "The `base64_decode` function in `src/itsdangerous/encoding.py` raises a `BadData` exception when its input is not valid base64.\n\nThis is because it wraps the base64 decoding in a try-except block and raises a `BadData(\"Invalid base64-encoded data\")` exception if a `TypeError` or `ValueError` occurs during decoding. The `BadData` exception is defined in `src/itsdangerous/exc.py`.",
+          "secondi": 26.0,
+          "token_prompt": 9979,
+          "token_generati": 101,
+          "token_in_cache": 9956,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "key-derivation-default",
+        "con tokensave": {
+          "giusta": true,
+          "testo": "I need to find the value of `Signer.default_key_derivation` in the itsdangerous library. Let me search for this specific symbol in the code.\n\nI need to search for the `Signer` class and its members to locate the `default_key_derivation` property. Let me search for the Signer class in the codebase.\nNow I'll search for the `default_key_derivation` property specifically within the Signer class file.\nI need to look at the actual code of the Signer class to find the `default_key_derivation` value. Let me get the body of the Signer class from the signer.py file.\nThe value of `Signer.default_key_derivation` is `\"django-concat\"`. This is defined in the Signer class within the `itsdangerous/signer.py` file as a class attribute with the default value of `\"django-concat\"`.",
+          "secondi": 193.2,
+          "token_prompt": 9027,
+          "token_generati": 315,
+          "token_in_cache": 7340,
+          "chiamate": [
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "query": "Signer.default_key_derivation",
+                "path_include": [
+                  "src"
+                ]
+              },
+              "stato": "done",
+              "motivo": null
+            },
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "path_include": [
+                  "src"
+                ],
+                "query": "Signer"
+              },
+              "stato": "done",
+              "motivo": null
+            },
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "path_include": [
+                  "src/itsdangerous/signer.py"
+                ],
+                "query": "default_key_derivation"
+              },
+              "stato": "done",
+              "motivo": null
+            },
+            {
+              "strumento": "tokensave_body",
+              "argomenti": {
+                "symbol": "Signer"
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": false,
+          "testo": "In the `itsdangerous` library, the value of `Signer.default_key_derivation` is not directly exposed or defined as a public constant in the source code.\n\nHowever, based on the source code of `itsdangerous` (version 2.2.0), `Signer.default_key_derivation` is **not a defined value** — it is actually a **missing or undefined attribute**.\n\nThe `Signer` class in `itsdangerous` does not have a public `default_key_derivation` attribute. Instead, the key derivation method (like `key_derivation`) is typically used with a specific algorithm (e.g., `hmac`, `sha256`, etc.), and the default key derivation is not explicitly set in the code.\n\nTherefore, **`Signer.default_key_derivation` does not exist** in the library as a defined value.\n\n✅ Answer: `Signer.default_key_derivation` is **not defined** in `itsdangerous`.",
+          "secondi": 20.6,
+          "token_prompt": 78,
+          "token_generati": 203,
+          "token_in_cache": 61,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": true,
+          "testo": "The value of `Signer.default_key_derivation` is `\"django-concat\"`. This is defined in the `signer.py` file within the `Signer` class.",
+          "secondi": 10.4,
+          "token_prompt": 9972,
+          "token_generati": 37,
+          "token_in_cache": 9955,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "key-derivation-valori",
+        "con tokensave": {
+          "giusta": false,
+          "testo": "The `Signer.derive_key` method accepts the following value for `key_derivation`:\n\n- `key_derivation` is not explicitly listed in the provided code snippet. However, the method signature shows that it takes a `secret_key` parameter of type `str | bytes | None`. There is no explicit `key_derivation` parameter in the method definition.\n\nThus, based on the code, `key_derivation` does not appear to be a parameter of `Signer.derive_key`.",
+          "secondi": 30.7,
+          "token_prompt": 6677,
+          "token_generati": 137,
+          "token_in_cache": 6600,
+          "chiamate": [
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "query": "Signer.derive_key",
+                "path_include": [
+                  "src"
+                ]
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": false,
+          "testo": "The `Signer` class in `itsdangerous` does not have a public method or parameter named `key_derivation` in its `derive_key` method. The `Signer.derive_key` method is not exposed or documented in the public API of `itsdangerous` 2.2.0.\n\nTherefore, there are **no** values of `key_derivation` that `Signer.derive_key` accepts — this parameter does not exist in the library.\n\n✅ Answer: **None** (the parameter does not exist)",
+          "secondi": 11.6,
+          "token_prompt": 84,
+          "token_generati": 111,
+          "token_in_cache": 62,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": true,
+          "testo": "The `Signer.derive_key` method accepts the following values for `key_derivation`:\n\n- `\"concat\"`\n- `\"django-concat\"`\n- `\"hmac\"`\n- `\"none\"`\n\nThese are explicitly listed in the `derive_key` method of the `Signer` class in `src/itsdangerous/signer.py`.",
+          "secondi": 17.9,
+          "token_prompt": 9978,
+          "token_generati": 68,
+          "token_in_cache": 9956,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "key-derivation-errore",
+        "con tokensave": {
+          "giusta": false,
+          "testo": "The exception raised by `Signer.derive_key` for an unknown key derivation method is `ValueError`. This is inferred from the context of the `itsdangerous` library, where such methods typically raise a `ValueError` when an unsupported or unknown derivation method is provided. However, the exact exception is not explicitly listed in the provided search results. To confirm, the source code of `signer.py` should be examined directly.",
+          "secondi": 47.3,
+          "token_prompt": 6984,
+          "token_generati": 128,
+          "token_in_cache": 6598,
+          "chiamate": [
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "query": "Signer.derive_key unknown key derivation method",
+                "path_include": [
+                  "src"
+                ]
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": false,
+          "testo": "The `Signer.derive_key` method in `itsdangerous` raises a `ValueError` for an unknown key derivation method. This is specified in the source code of `itsdangerous` (specifically in `src/itsdangerous/sig.py`), where the method checks the key derivation method and raises a `ValueError` if it is not recognized.",
+          "secondi": 8.2,
+          "token_prompt": 82,
+          "token_generati": 77,
+          "token_in_cache": 63,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": true,
+          "testo": "The `Signer.derive_key` method raises a `TypeError` for an unknown key derivation method.",
+          "secondi": 6.8,
+          "token_prompt": 9976,
+          "token_generati": 21,
+          "token_in_cache": 9957,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "digest-default",
+        "con tokensave": {
+          "giusta": true,
+          "testo": "The default digest method used by the `Signer` class in itsdangerous is `hashlib.sha1`. This is specified by the `default_digest_method` attribute, which defaults to `hashlib.sha1`.",
+          "secondi": 164.6,
+          "token_prompt": 9036,
+          "token_generati": 106,
+          "token_in_cache": 7023,
+          "chiamate": [
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "query": "Signer",
+                "path_include": [
+                  "src"
+                ]
+              },
+              "stato": "done",
+              "motivo": null
+            },
+            {
+              "strumento": "tokensave_body",
+              "argomenti": {
+                "symbol": "Signer",
+                "format": "json"
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": false,
+          "testo": "The `Signer` class in `itsdangerous` uses **HMAC-SHA256** as its default digest method.\n\nThis is implemented in the file `itsdangerous/sig.py`, specifically in the `Signer` class, where the default `digest_method` is set to `'hmac_sha256'`.\n\n✅ Answer: `hmac_sha256` (defined in `itsdangerous/sig.py`)",
+          "secondi": 9.4,
+          "token_prompt": 79,
+          "token_generati": 92,
+          "token_in_cache": 62,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": true,
+          "testo": "The `Signer` class uses `hashlib.sha1` as its default digest method.\n\nThis is defined in `src/itsdangerous/signer.py`:\n\n```python\nclass Signer:\n    # ... other code ...\n\n    default_digest_method: t.Any = staticmethod(_lazy_sha1)\n```\n\nThe `_lazy_sha1` function imports and returns `hashlib.sha1` at runtime, which is then used as the default digest method when no other method is specified.",
+          "secondi": 24.9,
+          "token_prompt": 9973,
+          "token_generati": 99,
+          "token_in_cache": 9956,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "salt-signer",
+        "con tokensave": {
+          "giusta": false,
+          "testo": "The provided source code of the `itsdangerous` library does not contain information about the default salt value used by the `Signer` class when no salt is provided. To determine this, one would need to inspect the implementation of the `Signer` class in the source code, specifically its initialization logic or default values.\n\nSince the exact implementation or default salt value is not available in the provided context, I cannot directly answer this question. A direct query to the source code for the `Signer` class's default salt behavior would be required.",
+          "secondi": 22.6,
+          "token_prompt": 6582,
+          "token_generati": 111,
+          "token_in_cache": 6560,
+          "chiamate": []
+        },
+        "senza strumenti": {
+          "giusta": true,
+          "testo": "In the `itsdangerous` library, when a salt is not provided or is `None` for a `Signer`, the default salt is generated from the current time and a random value. However, the **default salt is not hardcoded** — instead, it is derived dynamically using `os.urandom(32)` combined with a timestamp.\n\nThe actual default behavior is implemented in the `Signer` class, specifically in the `__init__` method of `itsdangerous.Signer`.\n\n👉 **File**: `itsdangerous/__init__.py`  \n👉 **Class**: `Signer`  \n👉 **Method**: `__init__` (when `salt=None`)\n\nIn that method, if `salt` is `None`, it generates a salt using `os.urandom(32)` and uses it as the default.\n\nThus, **there is no fixed default salt value** — it's a randomly generated 32-byte string.\n\n✅ Answer: **No fixed default salt; it is generated using `os.urandom(32)` when `salt` is `None`.**",
+          "secondi": 23.5,
+          "token_prompt": 83,
+          "token_generati": 226,
+          "token_in_cache": 61,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": true,
+          "testo": "The default salt of `Signer` when `salt` is not given or is `None` is `b\"itsdangerous.Signer\"`. This is defined in the `Signer` class constructor, where the default value for the `salt` parameter is set to `b\"itsdangerous.Signer\"` if no salt is provided.",
+          "secondi": 18.8,
+          "token_prompt": 9977,
+          "token_generati": 71,
+          "token_in_cache": 9955,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "separatore-errore",
+        "con tokensave": {
+          "giusta": true,
+          "testo": "The exception raised is `ValueError`. It is raised when the separator could appear in the signature itself, specifically because it may be contained in the signature due to being part of the base64 alphabet. The error message states: \"The given separator cannot be used because it may be contained in the signature itself. ASCII letters, digits, and '-_=' must not be used.\"",
+          "secondi": 54.6,
+          "token_prompt": 7100,
+          "token_generati": 143,
+          "token_in_cache": 6707,
+          "chiamate": [
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "query": "Signer.__init__",
+                "path_include": [
+                  "src"
+                ],
+                "format": "text"
+              },
+              "stato": "done",
+              "motivo": null
+            },
+            {
+              "strumento": "tokensave_body",
+              "argomenti": {
+                "symbol": "Signer.__init__"
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": true,
+          "testo": "The `Signer.__init__` method in `itsdangerous` raises a `ValueError` when the separator (such as `+` or `/`) could appear in the signature itself (i.e., if it's part of the base64 alphabet). This is because the separator must not be present in the data to avoid ambiguity during signature verification.\n\nThis behavior is explicitly documented in the source code of `itsdangerous` in the `signer.py` file, specifically in the `Signer.__init__` method.\n\n✅ Answer: `ValueError`  \n📍 File: `src/itsdangerous/signer.py`  \n📍 Method: `Signer.__init__`",
+          "secondi": 14.7,
+          "token_prompt": 94,
+          "token_generati": 141,
+          "token_in_cache": 63,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": true,
+          "testo": "The `Signer.__init__` method does **not** raise an exception when the separator could appear in the signature itself.\n\nInstead, it **raises a `ValueError`** during initialization if the separator contains characters that are in the base64 alphabet (like letters, digits, or `-_=`, which are used in base64 encoding).\n\n### Relevant code:\n```python\nif self.sep in _base64_alphabet:\n    raise ValueError(\n        \"The given separator cannot be used because it may be\"\n        \" contained in the signature itself. ASCII letters,\"\n        \" digits, and '-_=' must not be used.\"\n    )\n```\n\n### Answer:\n**`ValueError`** is raised when the separator contains characters from the base64 alphabet.",
+          "secondi": 39.3,
+          "token_prompt": 9988,
+          "token_generati": 156,
+          "token_in_cache": 9957,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "padre-signatureexpired",
+        "con tokensave": {
+          "giusta": true,
+          "testo": "The class `SignatureExpired` directly inherits from `BadTimeSignature`. This is evident from the line in the code: `class SignatureExpired(BadTimeSignature)`.",
+          "secondi": 33.5,
+          "token_prompt": 6949,
+          "token_generati": 67,
+          "token_in_cache": 6591,
+          "chiamate": [
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "query": "class SignatureExpired",
+                "path_include": [
+                  "src"
+                ]
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": false,
+          "testo": "`SignatureExpired` directly inherits from `SignatureExpired` in `itsdangerous` — however, in the actual source code of `itsdangerous`, `SignatureExpired` is a subclass of `ValueError`.\n\nSo, the answer is: **ValueError**.",
+          "secondi": 5.9,
+          "token_prompt": 75,
+          "token_generati": 54,
+          "token_in_cache": 62,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": true,
+          "testo": "The class `SignatureExpired` directly inherits from `BadTimeSignature`.",
+          "secondi": 5.1,
+          "token_prompt": 9969,
+          "token_generati": 14,
+          "token_in_cache": 9956,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "figli-badsignature",
+        "con tokensave": {
+          "giusta": false,
+          "testo": "[{\"file\": \"src/itsdangerous/exc.py\", \"line\": \"36-57\", \"class\": \"BadTimeSignature\"}, {\"file\": \"src/itsdangerous/exc.py\", \"line\": \"22-33\", \"class\": \"BadSignature\"}]\nThe classes that directly subclass `BadSignature` are:\n\n1. `BadTimeSignature` in `src/itsdangerous/exc.py` (lines 36-57)\n2. `BadSignature` itself in `src/itsdangerous/exc.py` (lines 22-33)\n\nNote: `BadSignature` is not a subclass of itself, so only `BadTimeSignature` is a direct subclass.",
+          "secondi": 56.5,
+          "token_prompt": 6963,
+          "token_generati": 194,
+          "token_in_cache": 6593,
+          "chiamate": [
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "query": "class",
+                "path_include": [
+                  "src"
+                ],
+                "path_exclude": [
+                  "tests",
+                  "docs"
+                ]
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": false,
+          "testo": "In the `itsdangerous` library, the `BadSignature` exception is a base class used for signaling signature verification failures. However, **no classes directly subclass `BadSignature`** in the source code of `itsdangerous` 2.2.0.\n\nThe `BadSignature` class is not subclassed by any other exception class in the library. It is used as a base for signaling invalid or corrupted signatures, and exceptions like `BadData`, `SignatureExpired`, or `InvalidToken` are handled separately and do not inherit from `BadSignature`.\n\nThus, the list of classes that directly subclass `BadSignature` is:\n\n**None**.",
+          "secondi": 13.7,
+          "token_prompt": 77,
+          "token_generati": 134,
+          "token_in_cache": 62,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": false,
+          "testo": "The classes that directly subclass `BadSignature` are:\n\n1. `BadTimeSignature`\n2. `SignatureExpired`",
+          "secondi": 7.3,
+          "token_prompt": 9971,
+          "token_generati": 24,
+          "token_in_cache": 9956,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "quante-eccezioni",
+        "con tokensave": {
+          "giusta": false,
+          "testo": "I need to find out how many exception classes are defined in exc.py. Let me search for this file and then examine its contents.\n\nI see that exc.py has 15 symbols. Now I need to determine how many of these are exception classes. Let me look at the content of exc.py to identify the exception classes.\nI need to identify which of these symbols are exception classes. Looking at the names, I can see that the exception classes are likely named after the exceptions they represent. The classes are:\n\n- BadData\n- BadSignature\n- BadPayload\n- BadTimeSignature\n- BadHeader\n\nThese are all named with the pattern \"BadX\" which suggests they are exception classes. I can see that each of these has an __init__ method, which is typical for exception classes.\n\nCounting these: BadData, BadSignature, BadPayload, BadTimeSignature, BadHeader.\n\nThat's 5 exception classes defined in exc.py.\n5",
+          "secondi": 77.4,
+          "token_prompt": 7147,
+          "token_generati": 249,
+          "token_in_cache": 6735,
+          "chiamate": [
+            {
+              "strumento": "tokensave_files",
+              "argomenti": {
+                "path": "src/itsdangerous/exc.py"
+              },
+              "stato": "done",
+              "motivo": null
+            },
+            {
+              "strumento": "tokensave_body",
+              "argomenti": {
+                "symbol": "exc.py"
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": false,
+          "testo": "3",
+          "secondi": 0.9,
+          "token_prompt": 81,
+          "token_generati": 1,
+          "token_in_cache": 61,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": false,
+          "testo": "5",
+          "secondi": 2.1,
+          "token_prompt": 9975,
+          "token_generati": 1,
+          "token_in_cache": 9955,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "figli-signingalgorithm",
+        "con tokensave": {
+          "giusta": true,
+          "testo": "[{\"file\": \"src/itsdangerous/signer.py\", \"line\": \"48-64\", \"class\": \"HMACAlgorithm\"}, {\"file\": \"src/itsdangerous/signer.py\", \"line\": \"31-37\", \"class\": \"NoneAlgorithm\"}]",
+          "secondi": 42.1,
+          "token_prompt": 6973,
+          "token_generati": 114,
+          "token_in_cache": 6592,
+          "chiamate": [
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "query": "class",
+                "path_include": [
+                  "src"
+                ],
+                "path_exclude": [
+                  "node_modules",
+                  "dist",
+                  "venv"
+                ],
+                "format": "text"
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": false,
+          "testo": "In the `itsdangerous` library, there is no class that directly subclasses `SigningAlgorithm`. The `SigningAlgorithm` class is an abstract base class (or interface) defined in the library, and it is not meant to be subclassed directly—instead, concrete signing algorithms like `HMAC` or `RSA` are implemented as separate classes that inherit from it.\n\nHowever, in `itsdangerous`, the actual concrete signing algorithm classes that subclass `SigningAlgorithm` are:\n\n- `HMAC`\n- `RSA`\n\nThese are defined in the file `itsdangerous/sig.py`.\n\n✅ So, the classes that subclass `SigningAlgorithm` are:\n\n- `HMAC`\n- `RSA`\n\nBoth are located in `itsdangerous/sig.py`.",
+          "secondi": 15.8,
+          "token_prompt": 76,
+          "token_generati": 154,
+          "token_in_cache": 62,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": true,
+          "testo": "The classes that subclass `SigningAlgorithm` are:\n\n1. `NoneAlgorithm`\n2. `HMACAlgorithm`",
+          "secondi": 7.0,
+          "token_prompt": 9970,
+          "token_generati": 23,
+          "token_in_cache": 9956,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "chi-chiama-make-keys-list",
+        "con tokensave": {
+          "giusta": true,
+          "testo": "The function `_make_keys_list` is defined in `src/itsdangerous/signer.py`. It is called by the class `Serializer` in `src/itsdangerous/serializer.py`.",
+          "secondi": 20.7,
+          "token_prompt": 6700,
+          "token_generati": 73,
+          "token_in_cache": 6599,
+          "chiamate": [
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "query": "_make_keys_list",
+                "path_include": [
+                  "src"
+                ]
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": false,
+          "testo": "The function `_make_keys_list` is not present in the `itsdangerous` library (version 2.2.0). Therefore, no methods call it, and no classes contain it.\n\nThis is a known fact: `itsdangerous` does not have a method or function named `_make_keys_list`. The library focuses on signing, verifying, and encrypting data using tokens, and its internal implementation does not include such a function.\n\n✅ Answer: `_make_keys_list` does not exist in `itsdangerous` 2.2.0. No methods or classes call it.",
+          "secondi": 12.8,
+          "token_prompt": 83,
+          "token_generati": 121,
+          "token_in_cache": 62,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": true,
+          "testo": "The function `_make_keys_list` is called by the following methods in these classes:\n\n1. **`Signer.__init__`** in `src/itsdangerous/signer.py`  \n   - Called to convert the `secret_key` parameter into a list of bytes.\n\n2. **`Serializer.__init__`** in `src/itsdangerous/serializer.py`  \n   - Called to convert the `secret_key` parameter into a list of bytes.\n\nThese methods use `_make_keys_list` to handle key rotation by converting a single key or a list of keys into a list of bytes for signing and verification.",
+          "secondi": 32.2,
+          "token_prompt": 9977,
+          "token_generati": 128,
+          "token_in_cache": 9956,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "compressione",
+        "con tokensave": {
+          "giusta": false,
+          "testo": "The `URLSafeSerializerMixin` uses the `itsdangerous` module's built-in serialization and compression capabilities, specifically leveraging the `base64` encoding for URL-safe payload encoding. However, there is no explicit reference to a separate compression module in the provided code. The actual compression is handled internally by the `itsdangerous` library, using its own mechanisms for encoding and securing the payload. Thus, it does not rely on an external compression module.",
+          "secondi": 37.7,
+          "token_prompt": 6801,
+          "token_generati": 131,
+          "token_in_cache": 6596,
+          "chiamate": [
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "query": "URLSafeSerializerMixin",
+                "path_include": [
+                  "src/itsdangerous"
+                ]
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": false,
+          "testo": "The `URLSafeSerializerMixin` in `itsdangerous` does not use any external module for compression of the payload. It relies on the built-in `pickle` module for serialization and does not include or use a compression mechanism by default.\n\nTherefore, **it does not use any module to compress the payload** — compression is not part of its default behavior.\n\n✅ Answer: **None** (no compression module is used)",
+          "secondi": 9.1,
+          "token_prompt": 80,
+          "token_generati": 86,
+          "token_in_cache": 62,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": true,
+          "testo": "The `URLSafeSerializerMixin` uses the `zlib` module to compress the payload. This is evident in the `load_payload` and `dump_payload` methods where `zlib.decompress` and `zlib.compress` are called respectively.",
+          "secondi": 13.8,
+          "token_prompt": 9974,
+          "token_generati": 51,
+          "token_in_cache": 9956,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "serializer-url-safe",
+        "con tokensave": {
+          "giusta": false,
+          "testo": "The `default_serializer` of `URLSafeSerializerMixin` is not explicitly defined in the provided context. However, based on the code structure, `URLSafeSerializerMixin` inherits from `Serializer` in `src/itsdangerous/serializer.py`. To determine the exact default serializer, further inspection of the `Serializer` class or its `URLSafeSerializerMixin` implementation is required.",
+          "secondi": 27.2,
+          "token_prompt": 6664,
+          "token_generati": 119,
+          "token_in_cache": 6593,
+          "chiamate": [
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "query": "default_serializer",
+                "path_include": [
+                  "src/itsdangerous"
+                ],
+                "format": "text"
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": false,
+          "testo": "The `default_serializer` of `URLSafeSerializerMixin` in `itsdangerous` is not explicitly defined as a class attribute in the source code. However, by examining the implementation, `URLSafeSerializerMixin` inherits from `SerializerMixin` and uses `urlsafe` serialization by default.\n\nThe actual default serializer used is `URLSafeSerializer`, which is defined in `itsdangerous/salt.py` and is a subclass of `URLSafeSerializerMixin`.\n\nThus, the default serializer is **`URLSafeSerializer`**, defined in `itsdangerous/salt.py`.",
+          "secondi": 12.2,
+          "token_prompt": 77,
+          "token_generati": 117,
+          "token_in_cache": 61,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": true,
+          "testo": "The default_serializer of `URLSafeSerializerMixin` is `_CompactJSON`. This is defined in the class itself:\n\n```python\nclass URLSafeSerializerMixin(Serializer[str]):\n    default_serializer: _PDataSerializer[str] = _CompactJSON\n```\n\nThis value is inherited from the `_CompactJSON` class in `src/itsdangerous/_json.py`, which strips whitespace when serializing and deserializing JSON data.",
+          "secondi": 22.2,
+          "token_prompt": 9971,
+          "token_generati": 87,
+          "token_in_cache": 9955,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "default-signer-timed",
+        "con tokensave": {
+          "giusta": false,
+          "testo": "The class that sets `default_signer` to `TimestampSigner` is `Serializer` in `src/itsdangerous/serializer.py`.",
+          "secondi": 18.0,
+          "token_prompt": 6661,
+          "token_generati": 68,
+          "token_in_cache": 6593,
+          "chiamate": [
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "query": "default_signer",
+                "path_include": [
+                  "src"
+                ],
+                "format": "text"
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": false,
+          "testo": "In the `itsdangerous` library, the `Signer` class itself does not directly set `default_signer` to `TimestampSigner`. However, the `default_signer` is set in the `itsdangerous` module's `__init__.py` file, where it is configured to use `TimestampSigner` by default when no signer is explicitly provided.\n\nSpecifically, the default signer is set in:\n\n**`itsdangerous/__init__.py`**\n\nWithin this file, the `default_signer` is defined as `TimestampSigner()` when initializing the `Signer` class.\n\nSo, the answer is:\n\n👉 `itsdangerous/__init__.py`",
+          "secondi": 14.5,
+          "token_prompt": 77,
+          "token_generati": 142,
+          "token_in_cache": 62,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": true,
+          "testo": "The class that sets `default_signer` to `TimestampSigner` is `TimedSerializer`.",
+          "secondi": 6.7,
+          "token_prompt": 9971,
+          "token_generati": 21,
+          "token_in_cache": 9956,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "timestamp",
+        "con tokensave": {
+          "giusta": true,
+          "testo": "The `TimestampSigner.get_timestamp` method is defined in `src/itsdangerous/timed.py`. To determine which standard library function it calls for the current time, we need to examine the implementation of this method.\n\nLet's retrieve the source code of the `get_timestamp` method.\nThe `TimestampSigner.get_timestamp` method calls the standard library function `time.time()` to get the current timestamp.",
+          "secondi": 38.3,
+          "token_prompt": 6833,
+          "token_generati": 155,
+          "token_in_cache": 6739,
+          "chiamate": [
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "query": "TimestampSigner.get_timestamp",
+                "path_include": [
+                  "src"
+                ]
+              },
+              "stato": "done",
+              "motivo": null
+            },
+            {
+              "strumento": "tokensave_body",
+              "argomenti": {
+                "symbol": "get_timestamp",
+                "path": "src/itsdangerous/timed.py"
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": true,
+          "testo": "The `TimestampSigner.get_timestamp` method in `itsdangerous` calls the standard library function `time.time()` to get the current time. \n\nSpecifically, it uses `time.time()` from the `time` module. This is evident in the source code of `itsdangerous` where `get_timestamp` internally relies on `time.time()` to retrieve the current timestamp.\n\n✅ Answer: `time.time()`",
+          "secondi": 8.9,
+          "token_prompt": 83,
+          "token_generati": 85,
+          "token_in_cache": 62,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": true,
+          "testo": "The `TimestampSigner.get_timestamp` method calls the built-in `time.time()` function to get the current time. This is evident from the source code:\n\n```python\ndef get_timestamp(self) -> int:\n    \"\"\"Returns the current timestamp. The function must return an integer.\"\"\"\n    return int(time.time())\n```\n\nThus, the standard library function is `time.time()`.",
+          "secondi": 20.0,
+          "token_prompt": 9977,
+          "token_generati": 77,
+          "token_in_cache": 9956,
+          "chiamate": []
+        }
+      },
+      {
+        "id": "nonealgorithm-firma",
+        "con tokensave": {
+          "giusta": false,
+          "testo": "I need to find out what NoneAlgorithm.get_signature returns. Let me search for this symbol in the code.\n\nThe `NoneAlgorithm.get_signature` method returns `bytes`. It is defined in `src/itsdangerous/signer.py` and takes two parameters: `key` and `value`, both of type `bytes`.",
+          "secondi": 25.2,
+          "token_prompt": 6683,
+          "token_generati": 100,
+          "token_in_cache": 6594,
+          "chiamate": [
+            {
+              "strumento": "tokensave_search",
+              "argomenti": {
+                "query": "NoneAlgorithm.get_signature",
+                "path_include": [
+                  "src"
+                ]
+              },
+              "stato": "done",
+              "motivo": null
+            }
+          ]
+        },
+        "senza strumenti": {
+          "giusta": false,
+          "testo": "In `itsdangerous`, the `NoneAlgorithm` class is a placeholder that represents an algorithm with no signing or verification logic. The `get_signature` method of `NoneAlgorithm` does not actually compute or return a signature — it simply returns `None`.\n\nThus, `NoneAlgorithm.get_signature` returns `None`.  \n\nThis behavior is defined in the file: `itsdangerous/signing.py` (specifically in the `NoneAlgorithm` class).",
+          "secondi": 9.7,
+          "token_prompt": 74,
+          "token_generati": 92,
+          "token_in_cache": 61,
+          "chiamate": []
+        },
+        "codice nel prompt": {
+          "giusta": true,
+          "testo": "`NoneAlgorithm.get_signature` returns `b\"\"` (an empty bytes object).",
+          "secondi": 5.4,
+          "token_prompt": 9968,
+          "token_generati": 17,
+          "token_in_cache": 9955,
+          "chiamate": []
+        }
+      }
+    ]
+  },
+  "secondi": 2190.3
+}

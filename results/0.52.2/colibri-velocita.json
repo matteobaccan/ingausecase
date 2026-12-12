@@ -1,0 +1,54 @@
+{
+  "caso": "colibri-velocita",
+  "versione": "0.52.2",
+  "inga": "inga 0.52.2",
+  "modello": "qwen3-4b",
+  "file_modello": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "sha256_modello": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "ctx": 4096,
+  "seed": 42,
+  "data": "2026-12-12T18:07:38Z",
+  "secondi_avvio": 2.0,
+  "stato": "errore",
+  "motivo": "RuntimeError: risposta senza usage o senza token: {'prompt_tokens': 512, 'completion_tokens': 0, 'total_tokens': 512} ''",
+  "dettagli": {
+    "inga": {
+      "pp": 97.51677442040751,
+      "tg": 10.243058574886863,
+      "token_prompt": 508,
+      "prove": [
+        {
+          "token_prompt": 508,
+          "token_generati": 128,
+          "ttft": 5.173,
+          "secondi": 17.594,
+          "pp": 98.21100080176734,
+          "tg": 10.224412767359699
+        },
+        {
+          "token_prompt": 506,
+          "token_generati": 128,
+          "ttft": 5.252,
+          "secondi": 17.672,
+          "pp": 96.34743415466795,
+          "tg": 10.225166238452042
+        },
+        {
+          "token_prompt": 508,
+          "token_generati": 128,
+          "ttft": 5.184,
+          "secondi": 17.539,
+          "pp": 97.99188830478728,
+          "tg": 10.279596718848849
+        }
+      ]
+    },
+    "inga_http": {
+      "token_al_secondo": 7.269347840478835,
+      "primo_output_p50": 5.2637868449999985,
+      "riuscite": 3,
+      "fallite": 0
+    }
+  },
+  "secondi": 138.1
+}

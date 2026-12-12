@@ -1,0 +1,351 @@
+{
+  "caso": "documenti",
+  "versione": "0.52.2",
+  "inga": "inga 0.52.2",
+  "modello": "qwen3-4b",
+  "file_modello": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "sha256_modello": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "ctx": 8192,
+  "seed": 42,
+  "data": "2026-12-12T18:09:56Z",
+  "modello_embedding": "minilm-multilingue",
+  "file_modello_embedding": "paraphrase-multilingual-MiniLM-L12-118M-v2-Q8_0.gguf",
+  "sha256_modello_embedding": "1bcc1fd3f65d1269f8e733218d77ac5a479796fade0e87257606c2c4f2854662",
+  "secondi_avvio": 2.0,
+  "stato": "ok",
+  "voto": 0.9666666666666667,
+  "voci": {
+    "risposta giusta": 0.9333333333333333,
+    "pagina giusta": 1.0,
+    "pagina giusta fra gli estratti": 1.0,
+    "estratti dal distrattore": 0.0
+  },
+  "dettagli": {
+    "domande": 15,
+    "pagine_della_wiki": [
+      "aziende/brevo",
+      "aziende/dyson",
+      "aziende/giotto-ai",
+      "aziende/sony",
+      "aziende/tripo",
+      "aziende/typesafe-ai",
+      "aziende/unitree",
+      "aziende/vangrid",
+      "modelli/alaya-world",
+      "modelli/kling-3-0",
+      "persone/andreas-thom",
+      "persone/georgi-gerganov",
+      "strumenti/buzz",
+      "strumenti/dreambeans",
+      "trend/loop-notturno-autonomo",
+      "aziende/axiom-math",
+      "aziende/black-forest-labs",
+      "aziende/character-ai",
+      "aziende/einride",
+      "aziende/higgsfield-games",
+      "aziende/instinct",
+      "aziende/oppo",
+      "aziende/runway",
+      "aziende/softbank",
+      "aziende/tradingview",
+      "aziende/valve",
+      "modelli/diffusiongemma",
+      "modelli/drama-3",
+      "modelli/fara-1-5",
+      "modelli/flux-3-image",
+      "modelli/frognano",
+      "modelli/gemini-3-5",
+      "modelli/gemini-3-8-flash-cyber",
+      "modelli/gpt-rosalind",
+      "modelli/mage-vl-4b",
+      "modelli/minerva",
+      "modelli/qwen-3-6-35b-a3b",
+      "modelli/qwen-3-7-max",
+      "persone/bill-gates",
+      "persone/greg-brockman",
+      "strumenti/ai-studio",
+      "strumenti/aletta",
+      "strumenti/anthropic-cybersecurity-skills",
+      "strumenti/atomic-task-graph",
+      "strumenti/claude-financial-services",
+      "strumenti/claude-personal-finance",
+      "strumenti/compositor",
+      "strumenti/flow-transform",
+      "strumenti/gemini-cli",
+      "strumenti/invidious",
+      "strumenti/litellm",
+      "strumenti/minimax-agent",
+      "strumenti/modly",
+      "strumenti/nango",
+      "strumenti/ollama-ocr",
+      "strumenti/openui",
+      "strumenti/prime-agent",
+      "strumenti/sunshine",
+      "strumenti/warp-terminal",
+      "trend/looped-transformers"
+    ],
+    "divina_commedia": {
+      "fonte": "divina-commedia",
+      "nome": "divina-commedia.pdf",
+      "lettura": "PDF letto da Inga",
+      "chunks": 475,
+      "pagine": 475,
+      "secondi": 148.6
+    },
+    "modo_documenti": {
+      "excerpts": 15
+    },
+    "risposte": [
+      {
+        "id": 1,
+        "risposta": "Sony Music ha chiesto di rimuovere oltre 260.000 brani generati con AI che imitavano artisti reali alle piattaforme di streaming a ottobre 2026.",
+        "estratto_citato": 1,
+        "pagina_data": "aziende/sony.md",
+        "pagina_attesa": "aziende/sony",
+        "risposta_ok": true,
+        "pagina_ok": true,
+        "pagina_fra_gli_estratti": true,
+        "estratti": [
+          "aziende/sony.md",
+          "aziende/valve.md"
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 43.5
+      },
+      {
+        "id": 2,
+        "risposta": "Il modello dello spazzolino CameraJet di Dyson è stato addestrato su 470.000 immagini dentali. [1]",
+        "estratto_citato": 1,
+        "pagina_data": "aziende/dyson.md",
+        "pagina_attesa": "aziende/dyson",
+        "risposta_ok": true,
+        "pagina_ok": true,
+        "pagina_fra_gli_estratti": true,
+        "estratti": [
+          "aziende/dyson.md",
+          "aziende/dyson.md",
+          "aziende/dyson.md"
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 27.6
+      },
+      {
+        "id": 3,
+        "risposta": "Losanna",
+        "estratto_citato": 1,
+        "pagina_data": "aziende/giotto-ai.md",
+        "pagina_attesa": "aziende/giotto-ai",
+        "risposta_ok": true,
+        "pagina_ok": true,
+        "pagina_fra_gli_estratti": true,
+        "estratti": [
+          "aziende/giotto-ai.md",
+          "aziende/giotto-ai.md"
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 12.8
+      },
+      {
+        "id": 4,
+        "risposta": "Il titolo Unitree è salito del 460 percento in chiusura il giorno del debutto sullo STAR Market di Shanghai.",
+        "estratto_citato": 1,
+        "pagina_data": "aziende/unitree.md",
+        "pagina_attesa": "aziende/unitree",
+        "risposta_ok": true,
+        "pagina_ok": true,
+        "pagina_fra_gli_estratti": true,
+        "estratti": [
+          "aziende/unitree.md"
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 25.3
+      },
+      {
+        "id": 5,
+        "risposta": "40 milioni di dollari",
+        "estratto_citato": 3,
+        "pagina_data": "aziende/typesafe-ai.md",
+        "pagina_attesa": "aziende/typesafe-ai",
+        "risposta_ok": true,
+        "pagina_ok": true,
+        "pagina_fra_gli_estratti": true,
+        "estratti": [
+          "aziende/giotto-ai.md",
+          "aziende/typesafe-ai.md",
+          "aziende/typesafe-ai.md",
+          "aziende/typesafe-ai.md"
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 17.9
+      },
+      {
+        "id": 6,
+        "risposta": "Una commissione del 10% trattiene Vangrid sul premio di un bounty accettato.",
+        "estratto_citato": 1,
+        "pagina_data": "aziende/vangrid.md",
+        "pagina_attesa": "aziende/vangrid",
+        "risposta_ok": true,
+        "pagina_ok": true,
+        "pagina_fra_gli_estratti": true,
+        "estratti": [
+          "aziende/vangrid.md",
+          "aziende/vangrid.md"
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 15.7
+      },
+      {
+        "id": 7,
+        "risposta": "Sendinblue",
+        "estratto_citato": 1,
+        "pagina_data": "aziende/brevo.md",
+        "pagina_attesa": "aziende/brevo",
+        "risposta_ok": true,
+        "pagina_ok": true,
+        "pagina_fra_gli_estratti": true,
+        "estratti": [
+          "aziende/brevo.md",
+          "persone/andreas-thom.md",
+          "strumenti/dreambeans.md"
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 10.5
+      },
+      {
+        "id": 8,
+        "risposta": "La piattaforma di generazione 3D Tripo è sviluppata dalla società Holymolly Ltd. [1]",
+        "estratto_citato": 1,
+        "pagina_data": "aziende/tripo.md",
+        "pagina_attesa": "aziende/tripo",
+        "risposta_ok": true,
+        "pagina_ok": true,
+        "pagina_fra_gli_estratti": true,
+        "estratti": [
+          "aziende/tripo.md",
+          "strumenti/modly.md"
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 16.3
+      },
+      {
+        "id": 9,
+        "risposta": "Lavora alla TU Dresda.",
+        "estratto_citato": 1,
+        "pagina_data": "persone/andreas-thom.md",
+        "pagina_attesa": "persone/andreas-thom",
+        "risposta_ok": true,
+        "pagina_ok": true,
+        "pagina_fra_gli_estratti": true,
+        "estratti": [
+          "persone/andreas-thom.md",
+          "persone/andreas-thom.md"
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 21.8
+      },
+      {
+        "id": 10,
+        "risposta": "Bulgaro",
+        "estratto_citato": 1,
+        "pagina_data": "persone/georgi-gerganov.md",
+        "pagina_attesa": "persone/georgi-gerganov",
+        "risposta_ok": true,
+        "pagina_ok": true,
+        "pagina_fra_gli_estratti": true,
+        "estratti": [
+          "persone/georgi-gerganov.md",
+          "persone/georgi-gerganov.md",
+          "strumenti/flow-transform.md"
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 8.6
+      },
+      {
+        "id": 11,
+        "risposta": "Non è possibile determinare l'azienda che ha sviluppato il modello di generazione video Kling 3.0 dalle informazioni fornite.",
+        "estratto_citato": 1,
+        "pagina_data": "modelli/kling-3-0.md",
+        "pagina_attesa": "modelli/kling-3-0",
+        "risposta_ok": false,
+        "pagina_ok": true,
+        "pagina_fra_gli_estratti": true,
+        "estratti": [
+          "modelli/kling-3-0.md",
+          "modelli/kling-3-0.md",
+          "modelli/kling-3-0.md"
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 10.7
+      },
+      {
+        "id": 12,
+        "risposta": "La risoluzione è 720p",
+        "estratto_citato": 1,
+        "pagina_data": "modelli/alaya-world.md",
+        "pagina_attesa": "modelli/alaya-world",
+        "risposta_ok": true,
+        "pagina_ok": true,
+        "pagina_fra_gli_estratti": true,
+        "estratti": [
+          "modelli/alaya-world.md",
+          "modelli/alaya-world.md"
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 6.9
+      },
+      {
+        "id": 13,
+        "risposta": "Le coppie di chiavi dei partecipanti, umani o agenti, nel workspace Buzz di Block usano la curva crittografica secp256k1. [2]",
+        "estratto_citato": 2,
+        "pagina_data": "strumenti/buzz.md",
+        "pagina_attesa": "strumenti/buzz",
+        "risposta_ok": true,
+        "pagina_ok": true,
+        "pagina_fra_gli_estratti": true,
+        "estratti": [
+          "aziende/typesafe-ai.md",
+          "strumenti/buzz.md",
+          "strumenti/buzz.md",
+          "strumenti/minimax-agent.md",
+          "trend/looped-transformers.md"
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 28.5
+      },
+      {
+        "id": 14,
+        "risposta": "Gozde Oznur ha presentato l'app sperimentale Dreambeans di Google Labs.",
+        "estratto_citato": 1,
+        "pagina_data": "strumenti/dreambeans.md",
+        "pagina_attesa": "strumenti/dreambeans",
+        "risposta_ok": true,
+        "pagina_ok": true,
+        "pagina_fra_gli_estratti": true,
+        "estratti": [
+          "strumenti/dreambeans.md",
+          "strumenti/dreambeans.md"
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 9.4
+      },
+      {
+        "id": 15,
+        "risposta": "Diciassette turni giornalieri",
+        "estratto_citato": 3,
+        "pagina_data": "trend/loop-notturno-autonomo.md",
+        "pagina_attesa": "trend/loop-notturno-autonomo",
+        "risposta_ok": true,
+        "pagina_ok": true,
+        "pagina_fra_gli_estratti": true,
+        "estratti": [
+          "trend/loop-notturno-autonomo.md",
+          "trend/loop-notturno-autonomo.md",
+          "trend/loop-notturno-autonomo.md"
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 8.5
+      }
+    ]
+  },
+  "secondi": 450.4
+}

@@ -1,0 +1,413 @@
+{
+  "caso": "contratti",
+  "versione": "0.52.2",
+  "inga": "inga 0.52.2",
+  "modello": "qwen3-4b",
+  "file_modello": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "sha256_modello": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "ctx": 8192,
+  "seed": 42,
+  "data": "2026-12-12T18:22:03Z",
+  "modello_embedding": "minilm-multilingue",
+  "file_modello_embedding": "paraphrase-multilingual-MiniLM-L12-118M-v2-Q8_0.gguf",
+  "sha256_modello_embedding": "1bcc1fd3f65d1269f8e733218d77ac5a479796fade0e87257606c2c4f2854662",
+  "secondi_avvio": 2.0,
+  "stato": "ok",
+  "voto": 0.7666666666666667,
+  "voci": {
+    "risposta giusta": 0.9333333333333333,
+    "articolo giusto": 0.6,
+    "citazione fra gli estratti": 0.9333333333333333,
+    "estratti dal distrattore": 0.05
+  },
+  "dettagli": {
+    "domande": 15,
+    "collezione": [
+      {
+        "fonte": "ccnl",
+        "nome": "ccnl-commercio-terziario-conflavoro.pdf",
+        "lettura": "PDF letto da Inga",
+        "chunks": 361,
+        "pagine": 96,
+        "secondi": 94.8
+      },
+      {
+        "fonte": "divina-commedia",
+        "nome": "divina-commedia.pdf",
+        "lettura": "PDF letto da Inga",
+        "chunks": 475,
+        "pagine": 475,
+        "secondi": 147.5
+      }
+    ],
+    "risposte": [
+      {
+        "id": 1,
+        "risposta": "Il periodo di prova non può superare i 60 giorni di effettivo lavoro per i livelli 2, 3, 4, 5 e Operatori di vendita.",
+        "articolo_dato": "1",
+        "articolo_atteso": "2",
+        "risposta_ok": true,
+        "articolo_ok": false,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 13,
+            "punteggio": 0.5859532356262207,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 14,
+            "punteggio": 0.36445358395576477,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 50,
+            "punteggio": 0.5193918943405151,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 150,
+            "punteggio": -0.019380798563361168,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 79.0
+      },
+      {
+        "id": 2,
+        "risposta": "6 mesi di calendario",
+        "articolo_dato": "1",
+        "articolo_atteso": "2",
+        "risposta_ok": true,
+        "articolo_ok": false,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 13,
+            "punteggio": 0.5909493565559387,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 3.8
+      },
+      {
+        "id": 3,
+        "risposta": "26 giorni lavorativi",
+        "articolo_dato": "16",
+        "articolo_atteso": "16",
+        "risposta_ok": true,
+        "articolo_ok": true,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 24,
+            "punteggio": 0.598047137260437,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 14.0
+      },
+      {
+        "id": 4,
+        "risposta": "La durata normale settimanale del lavoro per i dipendenti dei gestori di impianti di distribuzione carburanti non autostradali è di 45 ore.",
+        "articolo_dato": "7",
+        "articolo_atteso": "7",
+        "risposta_ok": true,
+        "articolo_ok": true,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 18,
+            "punteggio": 0.281124472618103,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 23.5
+      },
+      {
+        "id": 5,
+        "risposta": "72 ore annue di riduzione dell'orario di lavoro (ROL)",
+        "articolo_dato": "17",
+        "articolo_atteso": "17",
+        "risposta_ok": true,
+        "articolo_ok": true,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 24,
+            "punteggio": 0.3850724995136261,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 21.6
+      },
+      {
+        "id": 6,
+        "risposta": "Dopo 180 giorni di malattia in un anno solare cessa il diritto alla conservazione del posto di lavoro.",
+        "articolo_dato": "36",
+        "articolo_atteso": "36",
+        "risposta_ok": true,
+        "articolo_ok": true,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 32,
+            "punteggio": 0.29079127311706543,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 21.7
+      },
+      {
+        "id": 7,
+        "risposta": "La quattordicesima mensilità viene pagata in coincidenza con la mensilità di giugno e di ogni anno.",
+        "articolo_dato": "29",
+        "articolo_atteso": "29",
+        "risposta_ok": true,
+        "articolo_ok": true,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 30,
+            "punteggio": 0.4787956476211548,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 30,
+            "punteggio": 0.6144027709960938,
+            "da": [
+              "dense",
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 25.2
+      },
+      {
+        "id": 8,
+        "risposta": "20%",
+        "articolo_dato": "7",
+        "articolo_atteso": "12",
+        "risposta_ok": true,
+        "articolo_ok": false,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 22,
+            "punteggio": 0.38672491908073425,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 18.4
+      },
+      {
+        "id": 9,
+        "risposta": "Non è specificato nell'estratto il limite annuale individuale di ore per il prestito del lavoro straordinario.",
+        "articolo_dato": "1",
+        "articolo_atteso": "12",
+        "risposta_ok": false,
+        "articolo_ok": false,
+        "citazione_fra_gli_estratti": false,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 20,
+            "punteggio": 0.6720954775810242,
+            "da": [
+              "dense",
+              "bm25"
+            ]
+          },
+          {
+            "documento": "divina-commedia.pdf",
+            "pagina": 318,
+            "punteggio": -0.003339056158438325,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 20.7
+      },
+      {
+        "id": 10,
+        "risposta": "Il datore di lavoro deve dare 30 giorni di preavviso per licenziare un lavoratore del terzo livello con anzianità di servizio fino a 5 anni.",
+        "articolo_dato": "51",
+        "articolo_atteso": "51",
+        "risposta_ok": true,
+        "articolo_ok": true,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 43,
+            "punteggio": 0.3487127721309662,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 23.8
+      },
+      {
+        "id": 11,
+        "risposta": "Quindici giorni consecutivi di calendario",
+        "articolo_dato": "15",
+        "articolo_atteso": "21",
+        "risposta_ok": true,
+        "articolo_ok": false,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 23,
+            "punteggio": 0.48129284381866455,
+            "da": [
+              "bm25"
+            ]
+          },
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 26,
+            "punteggio": 0.43798184394836426,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 20.5
+      },
+      {
+        "id": 12,
+        "risposta": "La durata minima settimanale della prestazione a tempo parziale in un'azienda che occupa più di 30 dipendenti è di 18 ore.",
+        "articolo_dato": "78",
+        "articolo_atteso": "77",
+        "risposta_ok": true,
+        "articolo_ok": false,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 55,
+            "punteggio": 0.6133578419685364,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 19.0
+      },
+      {
+        "id": 13,
+        "risposta": "La durata massima del periodo di apprendistato professionalizzante, salvo il sesto livello e i profili artigiani, è di 36 mesi.",
+        "articolo_dato": "56",
+        "articolo_atteso": "56",
+        "risposta_ok": true,
+        "articolo_ok": true,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 49,
+            "punteggio": 0.6422291398048401,
+            "da": [
+              "dense",
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 18.5
+      },
+      {
+        "id": 14,
+        "risposta": "Il 4 ottobre si festeggia San Francesco d'Assisi.",
+        "articolo_dato": "14",
+        "articolo_atteso": "14",
+        "risposta_ok": true,
+        "articolo_ok": true,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 22,
+            "punteggio": 0.18545638024806976,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 20.5
+      },
+      {
+        "id": 15,
+        "risposta": "Un lavoratore può maturare al massimo 10 scatti di anzianità triennali presso la stessa azienda.",
+        "articolo_dato": "31",
+        "articolo_atteso": "31",
+        "risposta_ok": true,
+        "articolo_ok": true,
+        "citazione_fra_gli_estratti": true,
+        "estratti": [
+          {
+            "documento": "ccnl-commercio-terziario-conflavoro.pdf",
+            "pagina": 30,
+            "punteggio": 0.32557153701782227,
+            "da": [
+              "bm25"
+            ]
+          }
+        ],
+        "modo_documenti": "excerpts",
+        "secondi": 22.2
+      }
+    ]
+  },
+  "secondi": 599.1
+}

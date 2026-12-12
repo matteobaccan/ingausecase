@@ -1,0 +1,274 @@
+{
+  "caso": "colibri-moe",
+  "versione": "0.52.2",
+  "inga": "inga 0.52.2",
+  "modello": "qwen3-30b-a3b",
+  "file_modello": "Qwen3-30B-A3B-Q4_K_M.gguf",
+  "sha256_modello": "9f1a24700a339b09c06009b729b5c809e0b64c213b8af5b711b3dbdfd0c5ba48",
+  "ctx": 4096,
+  "seed": 42,
+  "data": "2026-12-12T18:12:14Z",
+  "stato": "ok",
+  "voto": 2.01264837575712,
+  "voci": {
+    "lettura del prompt (~512 token), Inga su Colibri": 1.8551489999111108,
+    "generazione (128 token), Inga su Colibri": 2.1701477516031296,
+    "risposte giuste, Inga": 1.0,
+    "risposte giuste, Colibri": 1.0,
+    "risposte con lo stesso testo": 0.5
+  },
+  "dettagli": {
+    "ram_gb": 8,
+    "domande": 10,
+    "colibri": "0a5504a1dc64f86fcd0fe7db298b0448c730e7e6",
+    "secondi_inga": 191,
+    "secondi_colibri": 233,
+    "misure": {
+      "inga": {
+        "pp": 45.84154832791896,
+        "tg": 9.18102378530699,
+        "token_prompt": 512,
+        "prove": [
+          {
+            "token_prompt": 512,
+            "token_generati": 128,
+            "ttft": 10.341,
+            "secondi": 25.387,
+            "pp": 49.51224578150272,
+            "tg": 8.440932620939263
+          },
+          {
+            "token_prompt": 510,
+            "token_generati": 128,
+            "ttft": 11.501,
+            "secondi": 24.677,
+            "pp": 44.34242951688765,
+            "tg": 9.638908928716067
+          },
+          {
+            "token_prompt": 512,
+            "token_generati": 128,
+            "ttft": 11.724,
+            "secondi": 25.145,
+            "pp": 43.6699696853665,
+            "tg": 9.463229806265641
+          }
+        ],
+        "cache_svuotata": true
+      },
+      "colibri": {
+        "pp": 24.71044014799644,
+        "tg": 4.2305984827645,
+        "token_prompt": 512,
+        "prove": [
+          {
+            "token_prompt": 512,
+            "token_generati": 128,
+            "ttft": 24.533,
+            "secondi": 55.297,
+            "pp": 20.869807789208867,
+            "tg": 4.1282125043890385
+          },
+          {
+            "token_prompt": 510,
+            "token_generati": 128,
+            "ttft": 19.008,
+            "secondi": 48.384,
+            "pp": 26.831472731451477,
+            "tg": 4.323246116200917
+          },
+          {
+            "token_prompt": 512,
+            "token_generati": 128,
+            "ttft": 19.372,
+            "secondi": 49.322,
+            "pp": 26.430039923328977,
+            "tg": 4.240336827703544
+          }
+        ],
+        "cache_svuotata": true
+      }
+    },
+    "motori": {
+      "inga": {
+        "secondi_avvio": 3.0,
+        "argomenti": [
+          "--mem-limit",
+          "8G"
+        ],
+        "picco_rss_gb": 8.73
+      },
+      "colibri": {
+        "secondi_avvio": 2.0,
+        "ram_gb": 8,
+        "picco_rss_gb": 3.54,
+        "thread": 2,
+        "contesto": 4096
+      }
+    },
+    "risposte": [
+      {
+        "n": 0,
+        "inga": {
+          "voto": 1.0,
+          "nota": "C su C",
+          "secondi": 11.4,
+          "testo": "Answer: C"
+        },
+        "colibri": {
+          "voto": 1.0,
+          "nota": "C su C",
+          "secondi": 16.9,
+          "testo": "Answer: C. The climate in the area was once tropical."
+        },
+        "uguali": false
+      },
+      {
+        "n": 1,
+        "inga": {
+          "voto": 1.0,
+          "nota": "B su B",
+          "secondi": 11.4,
+          "testo": "Answer: B"
+        },
+        "colibri": {
+          "voto": 1.0,
+          "nota": "B su B",
+          "secondi": 11.7,
+          "testo": "Answer: B"
+        },
+        "uguali": true
+      },
+      {
+        "n": 2,
+        "inga": {
+          "voto": 1.0,
+          "nota": "C su C",
+          "secondi": 11.0,
+          "testo": "Answer: C"
+        },
+        "colibri": {
+          "voto": 1.0,
+          "nota": "C su C",
+          "secondi": 15.1,
+          "testo": "Answer: C"
+        },
+        "uguali": true
+      },
+      {
+        "n": 3,
+        "inga": {
+          "voto": 1.0,
+          "nota": "C su C",
+          "secondi": 11.4,
+          "testo": "Answer: C"
+        },
+        "colibri": {
+          "voto": 1.0,
+          "nota": "C su C",
+          "secondi": 15.8,
+          "testo": "Answer: C"
+        },
+        "uguali": true
+      },
+      {
+        "n": 4,
+        "inga": {
+          "voto": 1.0,
+          "nota": "A su A",
+          "secondi": 11.1,
+          "testo": "Answer: A"
+        },
+        "colibri": {
+          "voto": 1.0,
+          "nota": "A su A",
+          "secondi": 15.6,
+          "testo": "Answer: A"
+        },
+        "uguali": true
+      },
+      {
+        "n": 5,
+        "inga": {
+          "voto": 1.0,
+          "nota": "C su C",
+          "secondi": 11.0,
+          "testo": "Answer: C. analogous structures."
+        },
+        "colibri": {
+          "voto": 1.0,
+          "nota": "C su C",
+          "secondi": 14.3,
+          "testo": "Answer: C"
+        },
+        "uguali": false
+      },
+      {
+        "n": 6,
+        "inga": {
+          "voto": 1.0,
+          "nota": "8.0 su 8.0",
+          "secondi": 28.7,
+          "testo": "Suzy’s iPhone is 1 year old.  \nBen's iPhone is two times older than Suzy's, so Ben's iPhone is 2 * 1 = 2 years old.  \nBrandon's iPhone is four times as old as Ben's, so Brandon's iPhone is 4 * 2 = 8 years old.  \n\nAnswer: 8"
+        },
+        "colibri": {
+          "voto": 1.0,
+          "nota": "8.0 su 8.0",
+          "secondi": 34.3,
+          "testo": "Suzy’s iPhone is 1 year old.  \nBen's iPhone is two times older than Suzy's, so Ben's iPhone is 2 * 1 = 2 years old.  \nBrandon's iPhone is four times as old as Ben's, so Brandon's iPhone is 4 * 2 = 8 years old.  \n\nAnswer: 8"
+        },
+        "uguali": true
+      },
+      {
+        "n": 7,
+        "inga": {
+          "voto": 1.0,
+          "nota": "25000.0 su 25000.0",
+          "secondi": 31.7,
+          "testo": "Marcy's full pension is $50,000 per year after 40 years.  \nShe becomes entitled to 5% of the pension per year after 20 years.  \nAfter 30 years, she has worked 10 years beyond the 20-year mark.  \nSo, she gets 5% × 10 = 50% of the pension.  \n50% of $50,000 is $25,000.  \n\nAnswer: 25000"
+        },
+        "colibri": {
+          "voto": 1.0,
+          "nota": "25000.0 su 25000.0",
+          "secondi": 52.6,
+          "testo": "Step 1: Marcy earns 5% of the pension value per year after 20 years.  \nStep 2: The full pension is $50,000 per year.  \nStep 3: After 20 years, she gets 5% of $50,000 per year, which is $2,500 per year.  \nStep 4: If she quits after 30 years, she has worked 30 years, so she gets 10 years of 5% increments (from year 20 to year 30).  \nStep 5: 10 years × $2,500 = $25,000.  \nStep 6: Her annual pension is $25,000.  \n\nAnswer: 25000"
+        },
+        "uguali": false
+      },
+      {
+        "n": 8,
+        "inga": {
+          "voto": 1.0,
+          "nota": "24.0 su 24.0",
+          "secondi": 25.6,
+          "testo": "Christina needs 0.75 gift bags per guest, and she invited 16 friends.  \nTotal gift bags needed = 16 × 0.75 = 12.  \nEach gift bag costs $2.  \nTotal cost = 12 × 2 = 24.  \n\nAnswer: 24"
+        },
+        "colibri": {
+          "voto": 1.0,
+          "nota": "24.0 su 24.0",
+          "secondi": 24.6,
+          "testo": "Christina invited 16 friends. She needs 0.75 gift bags per guest, so 16 × 0.75 = 12 gift bags. Each gift bag costs $2, so 12 × 2 = 24.  \n\nAnswer: 24"
+        },
+        "uguali": false
+      },
+      {
+        "n": 9,
+        "inga": {
+          "voto": 1.0,
+          "nota": "95.0 su 95.0",
+          "secondi": 38.0,
+          "testo": "First, calculate the total time to peel all potatoes: 60 potatoes × 1.5 minutes = 90 minutes.  \nNext, calculate the total time to cut all potatoes: 60 potatoes × 5 seconds = 300 seconds.  \nConvert 300 seconds to minutes: 300 ÷ 60 = 5 minutes.  \nAdd the two times together: 90 minutes + 5 minutes = 95 minutes.  \n\nAnswer: 95"
+        },
+        "colibri": {
+          "voto": 1.0,
+          "nota": "95.0 su 95.0",
+          "secondi": 32.1,
+          "testo": "First, calculate the total time to peel all potatoes: 60 potatoes × 1.5 minutes = 90 minutes.  \nNext, calculate the total time to cut all potatoes: 60 potatoes × 5 seconds = 300 seconds, which is 5 minutes.  \nAdd the two times together: 90 minutes + 5 minutes = 95 minutes.  \n\nAnswer: 95"
+        },
+        "uguali": false
+      }
+    ],
+    "frasi": 33
+  },
+  "secondi": 835.0
+}
