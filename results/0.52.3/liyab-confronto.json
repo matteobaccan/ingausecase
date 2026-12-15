@@ -1,0 +1,196 @@
+{
+  "caso": "liyab-confronto",
+  "versione": "0.52.3",
+  "inga": "inga 0.52.3",
+  "modello": "qwen3-4b",
+  "file_modello": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "sha256_modello": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "ctx": 4096,
+  "seed": 42,
+  "data": "2026-12-15T23:10:06Z",
+  "stato": "ok",
+  "voto": 3.424556750222899,
+  "voci": {
+    "qwen3-0.6b: prompt, Inga API su Liyab": 3.4770849297515585,
+    "qwen3-0.6b: generazione, Inga API su Liyab": 6.490532530310334,
+    "qwen3-0.6b: prompt, Inga bench su Liyab": 3.608520475986016,
+    "qwen3-0.6b: generazione, Inga bench su Liyab": 4.316472975420922,
+    "qwen3-0.6b: generazione, Inga API su Inga bench": 1.503665739892049,
+    "qwen3-0.6b: picco di RAM, Inga API (MiB)": 1080.8666666666668,
+    "qwen3-0.6b: picco di RAM, Inga bench (MiB)": 1060.2,
+    "qwen3-0.6b: picco di RAM, Liyab (MiB)": 699.3000000000001,
+    "qwen3-4b: prompt, Inga API su Liyab": 2.5157235896558205,
+    "qwen3-4b: generazione, Inga API su Liyab": 1.214885951173882,
+    "qwen3-4b: prompt, Inga bench su Liyab": 2.5803977059918877,
+    "qwen3-4b: generazione, Inga bench su Liyab": 1.2935973528725617,
+    "qwen3-4b: generazione, Inga API su Inga bench": 0.9391530900060261,
+    "qwen3-4b: picco di RAM, Inga API (MiB)": 2835.566666666667,
+    "qwen3-4b: picco di RAM, Inga bench (MiB)": 2792.133333333333,
+    "qwen3-4b: picco di RAM, Liyab (MiB)": 2506.3333333333335
+  },
+  "dettagli": {
+    "modelli": {
+      "qwen3-0.6b": {
+        "giri": [
+          {
+            "inga_api": {
+              "pp": 409.2800984894196,
+              "tg": 78.17291904722032,
+              "token_prompt": 512,
+              "picco_mib": 1087.2
+            },
+            "inga_bench": {
+              "pp": 423.8379257281849,
+              "tg": 51.77055808143502,
+              "picco_mib": 1060.3
+            },
+            "liyab": {
+              "pp": 117.81526890523408,
+              "tg": 11.969034317577497,
+              "token_prompt": 508,
+              "picco_mib": 699.2
+            }
+          },
+          {
+            "inga_bench": {
+              "pp": 424.6774407289143,
+              "tg": 51.45762457339951,
+              "picco_mib": 1060.3
+            },
+            "liyab": {
+              "pp": 116.97885688076109,
+              "tg": 11.969624297998028,
+              "token_prompt": 506,
+              "picco_mib": 699.4
+            },
+            "inga_api": {
+              "pp": 410.55461963090397,
+              "tg": 77.49436169635078,
+              "token_prompt": 512,
+              "picco_mib": 1077.7
+            }
+          },
+          {
+            "liyab": {
+              "pp": 117.852960336447,
+              "tg": 11.969481027807085,
+              "token_prompt": 508,
+              "picco_mib": 699.3
+            },
+            "inga_api": {
+              "pp": 406.3491505568202,
+              "tg": 77.39566771472987,
+              "token_prompt": 512,
+              "picco_mib": 1077.7
+            },
+            "inga_bench": {
+              "pp": 424.0188646125372,
+              "tg": 51.768331713467184,
+              "picco_mib": 1060.0
+            }
+          }
+        ],
+        "medie": {
+          "inga_api": {
+            "pp": 408.72795622571454,
+            "tg": 77.68764948610033,
+            "picco_mib": 1080.8666666666668
+          },
+          "inga_bench": {
+            "pp": 424.17807702321215,
+            "tg": 51.6655047894339,
+            "picco_mib": 1060.2
+          },
+          "liyab": {
+            "pp": 117.54902870748072,
+            "tg": 11.969379881127537,
+            "picco_mib": 699.3000000000001
+          }
+        },
+        "frasi": 33
+      },
+      "qwen3-4b": {
+        "giri": [
+          {
+            "inga_api": {
+              "pp": 63.63536748435808,
+              "tg": 12.732801449841563,
+              "token_prompt": 508,
+              "picco_mib": 2832.4
+            },
+            "inga_bench": {
+              "pp": 65.38100029809279,
+              "tg": 13.527008388116183,
+              "picco_mib": 2792.4
+            },
+            "liyab": {
+              "pp": 25.209827147926898,
+              "tg": 10.353588920779393,
+              "token_prompt": 508,
+              "picco_mib": 2506.2
+            }
+          },
+          {
+            "inga_bench": {
+              "pp": 65.46229361346134,
+              "tg": 13.53498770174695,
+              "picco_mib": 2792.0
+            },
+            "liyab": {
+              "pp": 25.340878638375496,
+              "tg": 10.488416658710886,
+              "token_prompt": 506,
+              "picco_mib": 2506.4
+            },
+            "inga_api": {
+              "pp": 63.75665131600949,
+              "tg": 12.713669376245148,
+              "token_prompt": 508,
+              "picco_mib": 2832.4
+            }
+          },
+          {
+            "liyab": {
+              "pp": 25.505141118489803,
+              "tg": 10.484209500922734,
+              "token_prompt": 508,
+              "picco_mib": 2506.4
+            },
+            "inga_api": {
+              "pp": 63.94346938926977,
+              "tg": 12.611307778558471,
+              "token_prompt": 508,
+              "picco_mib": 2841.9
+            },
+            "inga_bench": {
+              "pp": 65.41103896884186,
+              "tg": 13.46151281367567,
+              "picco_mib": 2792.0
+            }
+          }
+        ],
+        "medie": {
+          "inga_api": {
+            "pp": 63.77849606321245,
+            "tg": 12.685926201548392,
+            "picco_mib": 2835.566666666667
+          },
+          "inga_bench": {
+            "pp": 65.418110960132,
+            "tg": 13.507836301179601,
+            "picco_mib": 2792.133333333333
+          },
+          "liyab": {
+            "pp": 25.351948968264065,
+            "tg": 10.442071693471005,
+            "picco_mib": 2506.3333333333335
+          }
+        },
+        "frasi": 33
+      }
+    },
+    "liyab": "f187d3ecf950994755aafb94488c7b8fe90a15c8",
+    "cpu": 4
+  },
+  "secondi": 485.0
+}

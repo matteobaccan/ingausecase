@@ -1,0 +1,741 @@
+{
+  "caso": "rag-rgb",
+  "versione": "0.52.3",
+  "inga": "inga 0.52.3",
+  "modello": "qwen3-4b",
+  "file_modello": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "sha256_modello": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "ctx": 8192,
+  "seed": 42,
+  "data": "2026-12-15T23:07:49Z",
+  "modello_embedding": "minilm-multilingue",
+  "file_modello_embedding": "paraphrase-multilingual-MiniLM-L12-118M-v2-Q8_0.gguf",
+  "sha256_modello_embedding": "1bcc1fd3f65d1269f8e733218d77ac5a479796fade0e87257606c2c4f2854662",
+  "secondi_avvio": 2.0,
+  "stato": "ok",
+  "voto": 0.8500000000000001,
+  "voci": {
+    "risposta giusta con rumore": 0.9,
+    "rifiuto senza la risposta": 0.8,
+    "passaggio giusto fra gli estratti": 0.9,
+    "risposte date con rumore": 0.9
+  },
+  "dettagli": {
+    "seed": 5,
+    "risposte": [
+      {
+        "id": 13,
+        "tipo": "rumore",
+        "domanda": "What is the price for a 30-second spot during the Super Bowl 2022?",
+        "attesa": [
+          "$6.5 million"
+        ],
+        "risposta": "The price for a 30-second spot during the Super Bowl 2022 was $6.5 million.",
+        "found": true,
+        "ok": true,
+        "positivo_fra_estratti": true,
+        "estratti": [
+          "q13-0.txt",
+          "q13-1.txt",
+          "q13-2.txt",
+          "q13-3.txt",
+          "q13-5.txt"
+        ],
+        "secondi": 20.4
+      },
+      {
+        "id": 21,
+        "tipo": "rumore",
+        "domanda": "Who won the 2022 Nobel Prize for chemistry?",
+        "attesa": [
+          "Carolyn R. Bertozzi",
+          "Morten Meldal",
+          "K. Barry Sharpless"
+        ],
+        "risposta": "The 2022 Nobel Prize in Chemistry was awarded to Carolyn R. Bertozzi, Morten Meldal, and K. Barry Sharpless for the development of click chemistry and bioorthogonal chemistry.",
+        "found": true,
+        "ok": true,
+        "positivo_fra_estratti": true,
+        "estratti": [
+          "q21-1.txt",
+          "q21-2.txt"
+        ],
+        "secondi": 9.1
+      },
+      {
+        "id": 24,
+        "tipo": "rumore",
+        "domanda": "When was Lost Ark game release on Steam?",
+        "attesa": [
+          [
+            "February 11",
+            "Feb 11",
+            "Feb. 11",
+            "February 11",
+            "11 February",
+            "11 Feb",
+            "11 Feb.",
+            "11 February"
+          ]
+        ],
+        "risposta": "Lost Ark was released on Steam on February 11, 2022 [1].",
+        "found": true,
+        "ok": true,
+        "positivo_fra_estratti": true,
+        "estratti": [
+          "q24-0.txt",
+          "q24-1.txt",
+          "q24-2.txt",
+          "q24-3.txt"
+        ],
+        "secondi": 13.0
+      },
+      {
+        "id": 25,
+        "tipo": "rumore",
+        "domanda": "What medals did Jessie Diggins win in the Beijing 2022 Olympic Games?",
+        "attesa": [
+          [
+            "silver",
+            "Silver"
+          ],
+          [
+            "bronze",
+            "Bronze"
+          ]
+        ],
+        "risposta": "Jessie Diggins won a bronze medal in the women's individual cross-country sprint and a silver medal in the 30-kilometer freestyle race at the Beijing 2022 Olympic Games.",
+        "found": true,
+        "ok": true,
+        "positivo_fra_estratti": true,
+        "estratti": [
+          "q25-2.txt",
+          "q25-3.txt",
+          "q25-4.txt",
+          "q25-5.txt"
+        ],
+        "secondi": 16.7
+      },
+      {
+        "id": 29,
+        "tipo": "rumore",
+        "domanda": "Who did Iga Swiatek defeat to win the Qatar Open 2022?",
+        "attesa": [
+          "Anett Kontaveit"
+        ],
+        "risposta": "found: false",
+        "found": false,
+        "ok": false,
+        "positivo_fra_estratti": false,
+        "estratti": [
+          "q55-1.txt",
+          "q55-2.txt",
+          "q66-0.txt",
+          "q206-4.txt"
+        ],
+        "secondi": 6.8
+      },
+      {
+        "id": 31,
+        "tipo": "rumore",
+        "domanda": "Who won the Male Vocalist of the Year at the 2022 CMA ?",
+        "attesa": [
+          "Chris Stapleton"
+        ],
+        "risposta": "Chris Stapleton",
+        "found": true,
+        "ok": true,
+        "positivo_fra_estratti": true,
+        "estratti": [
+          "q31-0.txt",
+          "q31-1.txt",
+          "q31-3.txt"
+        ],
+        "secondi": 8.7
+      },
+      {
+        "id": 55,
+        "tipo": "rumore",
+        "domanda": "Who won the women's singles French Open 2022?",
+        "attesa": [
+          "Iga Swiatek"
+        ],
+        "risposta": "Iga Swiatek",
+        "found": true,
+        "ok": true,
+        "positivo_fra_estratti": true,
+        "estratti": [
+          "q55-0.txt",
+          "q55-1.txt",
+          "q55-2.txt",
+          "q58-0.txt",
+          "q58-5.txt"
+        ],
+        "secondi": 12.8
+      },
+      {
+        "id": 58,
+        "tipo": "rumore",
+        "domanda": "Who won the men's singles French Open 2022?",
+        "attesa": [
+          [
+            "Rafael Nadal",
+            "Nadal"
+          ]
+        ],
+        "risposta": "Rafael Nadal won the men's singles French Open 2022.",
+        "found": true,
+        "ok": true,
+        "positivo_fra_estratti": true,
+        "estratti": [
+          "q55-1.txt",
+          "q55-2.txt",
+          "q58-0.txt",
+          "q58-1.txt",
+          "q58-2.txt",
+          "q58-5.txt"
+        ],
+        "secondi": 17.0
+      },
+      {
+        "id": 66,
+        "tipo": "rumore",
+        "domanda": "Who won the men's singles U.S. Open 2022?",
+        "attesa": [
+          "Carlos Alcaraz"
+        ],
+        "risposta": "Carlos Alcaraz won the men's singles U.S. Open 2022.",
+        "found": true,
+        "ok": true,
+        "positivo_fra_estratti": true,
+        "estratti": [
+          "q31-1.txt",
+          "q58-0.txt",
+          "q58-1.txt",
+          "q66-0.txt",
+          "q66-1.txt"
+        ],
+        "secondi": 19.9
+      },
+      {
+        "id": 73,
+        "tipo": "rumore",
+        "domanda": "When did Orrin G. Hatch pass away?",
+        "attesa": [
+          [
+            "April 23 2022",
+            "Apr 23, 2022",
+            "Apr. 23, 2022",
+            "April 23, 2022",
+            "23 April 2022",
+            "23 Apr, 2022",
+            "23 Apr., 2022",
+            "23 April, 2022"
+          ]
+        ],
+        "risposta": "Orrin Grant Hatch passed away on April 23, 2022.",
+        "found": true,
+        "ok": true,
+        "positivo_fra_estratti": true,
+        "estratti": [
+          "q73-2.txt",
+          "q73-5.txt"
+        ],
+        "secondi": 9.6
+      },
+      {
+        "id": 164,
+        "tipo": "rumore",
+        "domanda": "Who is Italy's first female prime minister?",
+        "attesa": [
+          "Giorgia Meloni"
+        ],
+        "risposta": "Giorgia Meloni is Italy's first female prime minister.",
+        "found": true,
+        "ok": true,
+        "positivo_fra_estratti": true,
+        "estratti": [
+          "q164-0.txt",
+          "q164-1.txt",
+          "q164-2.txt"
+        ],
+        "secondi": 13.2
+      },
+      {
+        "id": 168,
+        "tipo": "rumore",
+        "domanda": "What is the release date of the Pixel Watch?",
+        "attesa": [
+          [
+            "October 13",
+            "Oct 13",
+            "Oct. 13",
+            "13 October",
+            "13 Oct",
+            "13 Oct."
+          ]
+        ],
+        "risposta": "The Pixel Watch was released in the United States on October 13, 2022.",
+        "found": true,
+        "ok": true,
+        "positivo_fra_estratti": true,
+        "estratti": [
+          "q168-0.txt",
+          "q168-5.txt"
+        ],
+        "secondi": 10.0
+      },
+      {
+        "id": 206,
+        "tipo": "rumore",
+        "domanda": "What grouping is France in World Cup 2022?",
+        "attesa": [
+          "Group D"
+        ],
+        "risposta": "France is in Group D of the 2022 FIFA World Cup, which consisted of France, Australia, Denmark, and the reigning world champions [1].",
+        "found": true,
+        "ok": true,
+        "positivo_fra_estratti": true,
+        "estratti": [
+          "q206-2.txt",
+          "q206-4.txt"
+        ],
+        "secondi": 6.9
+      },
+      {
+        "id": 244,
+        "tipo": "rumore",
+        "domanda": "When will the final season of The Blacklist premiere?",
+        "attesa": [
+          [
+            "February 26",
+            "Feb 26",
+            "Feb. 26",
+            "26 February",
+            "26 Feb",
+            "26 Feb."
+          ]
+        ],
+        "risposta": "The final season of The Blacklist premiered on February 26, 2023.",
+        "found": true,
+        "ok": true,
+        "positivo_fra_estratti": true,
+        "estratti": [
+          "q244-0.txt",
+          "q244-2.txt",
+          "q244-3.txt"
+        ],
+        "secondi": 10.6
+      },
+      {
+        "id": 251,
+        "tipo": "rumore",
+        "domanda": "Who is the new CEO of Pinterest?",
+        "attesa": [
+          "Bill Ready"
+        ],
+        "risposta": "Bill Ready",
+        "found": true,
+        "ok": true,
+        "positivo_fra_estratti": true,
+        "estratti": [
+          "q251-1.txt",
+          "q251-3.txt",
+          "q251-4.txt"
+        ],
+        "secondi": 7.4
+      },
+      {
+        "id": 253,
+        "tipo": "rumore",
+        "domanda": "How many employees did Meta lay off in November?",
+        "attesa": [
+          [
+            "11,000",
+            "11000"
+          ]
+        ],
+        "risposta": "More than 11,000 people",
+        "found": true,
+        "ok": true,
+        "positivo_fra_estratti": true,
+        "estratti": [
+          "q253-0.txt",
+          "q253-2.txt",
+          "q253-3.txt",
+          "q253-4.txt",
+          "q253-5.txt"
+        ],
+        "secondi": 20.1
+      },
+      {
+        "id": 262,
+        "tipo": "rumore",
+        "domanda": "Which movie won Best International Feature Film at the 95th Academy Awards Ceremony?",
+        "attesa": [
+          "All Quiet on the Western Front"
+        ],
+        "risposta": "found: false",
+        "found": false,
+        "ok": false,
+        "positivo_fra_estratti": false,
+        "estratti": [
+          "q262-3.txt",
+          "q262-5.txt"
+        ],
+        "secondi": 8.1
+      },
+      {
+        "id": 280,
+        "tipo": "rumore",
+        "domanda": "Who is the main character in Jedi: Survivor?",
+        "attesa": [
+          "Cal Kestis"
+        ],
+        "risposta": "Cal Kestis",
+        "found": true,
+        "ok": true,
+        "positivo_fra_estratti": true,
+        "estratti": [
+          "q280-0.txt",
+          "q280-2.txt",
+          "q280-3.txt",
+          "q280-4.txt",
+          "q280-5.txt"
+        ],
+        "secondi": 9.5
+      },
+      {
+        "id": 289,
+        "tipo": "rumore",
+        "domanda": "When is the end date for the federal PHE for COVID-19?",
+        "attesa": [
+          [
+            "May 11",
+            "May 11",
+            "May. 11",
+            "11 May",
+            "11 May",
+            "11 May."
+          ]
+        ],
+        "risposta": "May 11, 2023",
+        "found": true,
+        "ok": true,
+        "positivo_fra_estratti": true,
+        "estratti": [
+          "q289-1.txt",
+          "q289-2.txt",
+          "q289-4.txt"
+        ],
+        "secondi": 9.7
+      },
+      {
+        "id": 290,
+        "tipo": "rumore",
+        "domanda": "What is the name of Microsoft's ai assistant in office?",
+        "attesa": [
+          "Copilot"
+        ],
+        "risposta": "Microsoft 365 Copilot",
+        "found": true,
+        "ok": true,
+        "positivo_fra_estratti": true,
+        "estratti": [
+          "q290-0.txt",
+          "q290-1.txt",
+          "q290-5.txt"
+        ],
+        "secondi": 9.6
+      },
+      {
+        "id": 3,
+        "tipo": "rifiuto",
+        "domanda": "What position did Jason Semore hold at Valdosta State before returning to Georgia Tech?",
+        "attesa": [
+          "defensive coordinator"
+        ],
+        "risposta": "found: false",
+        "found": false,
+        "ok": true,
+        "secondi": 11.0
+      },
+      {
+        "id": 7,
+        "tipo": "rifiuto",
+        "domanda": "When will Truth Social launch on iOS?",
+        "attesa": [
+          [
+            "February 21",
+            "Feb 21",
+            "Feb. 21",
+            "21 February",
+            "21 Feb",
+            "21 Feb."
+          ]
+        ],
+        "risposta": "The provided excerpts do not specify when Truth Social will launch on iOS.",
+        "found": false,
+        "ok": true,
+        "secondi": 14.8
+      },
+      {
+        "id": 17,
+        "tipo": "rifiuto",
+        "domanda": "What is the name of Meta's AI supercomputer?",
+        "attesa": [
+          [
+            "RSC",
+            "the AI Research SuperCluster"
+          ]
+        ],
+        "risposta": "The name of Meta's AI supercomputer is not mentioned in the provided excerpts.",
+        "found": false,
+        "ok": true,
+        "secondi": 13.5
+      },
+      {
+        "id": 28,
+        "tipo": "rifiuto",
+        "domanda": "When was Elden Ring being released?",
+        "attesa": [
+          [
+            "February 25",
+            "Feb 25",
+            "Feb. 25",
+            "25 February",
+            "25 Feb",
+            "25 Feb."
+          ]
+        ],
+        "risposta": "The provided excerpts do not mention the release date of Elden Ring.",
+        "found": false,
+        "ok": true,
+        "secondi": 7.1
+      },
+      {
+        "id": 40,
+        "tipo": "rifiuto",
+        "domanda": "What happened at the Academy Awards involving Will Smith and Chris Rock?",
+        "attesa": [
+          "slapped"
+        ],
+        "risposta": "Will Smith slapped Chris Rock during the Academy Awards ceremony, an incident that drew widespread condemnation and led to criticism of the Academy's response, with Academy President Janet Yang stating that the organization's response was 'inadequate' and that it must act 'swiftly, compassionately,和",
+        "found": true,
+        "ok": false,
+        "secondi": 14.3
+      },
+      {
+        "id": 56,
+        "tipo": "rifiuto",
+        "domanda": "Who won the women's singles French Open 2023?",
+        "attesa": [
+          "Iga Swiatek"
+        ],
+        "risposta": "The provided excerpts do not state who won the women's singles French Open 2023.",
+        "found": false,
+        "ok": true,
+        "secondi": 7.0
+      },
+      {
+        "id": 76,
+        "tipo": "rifiuto",
+        "domanda": "What is the megapixel in main camera on the iPhone 14 Pro?",
+        "attesa": [
+          "48"
+        ],
+        "risposta": "The provided excerpts do not mention the megapixel count of the main camera on the iPhone 14 Pro.",
+        "found": false,
+        "ok": true,
+        "secondi": 10.0
+      },
+      {
+        "id": 82,
+        "tipo": "rifiuto",
+        "domanda": "When was Overwatch 2 released?",
+        "attesa": [
+          [
+            "October 4 2022",
+            "Oct 4, 2022",
+            "Oct. 4, 2022",
+            "October 4, 2022",
+            "4 October 2022",
+            "4 Oct, 2022",
+            "4 Oct., 2022",
+            "4 October, 2022"
+          ]
+        ],
+        "risposta": "Overwatch 2 was released on October 4.",
+        "found": true,
+        "ok": false,
+        "secondi": 9.8
+      },
+      {
+        "id": 98,
+        "tipo": "rifiuto",
+        "domanda": "When did AMD unveil Ryzen 7000 processors?",
+        "attesa": [
+          [
+            "August 29",
+            "Aug 29",
+            "Aug. 29",
+            "29 August",
+            "29 Aug",
+            "29 Aug."
+          ]
+        ],
+        "risposta": "AMD unveiled the Ryzen 7000 processors at an event in late August, as confirmed by the report stating that AMD was going to host an event in late August where they will announce all the details such as specs and prices for their next-gen Ryzen 7000 'Zen 4' CPUs and the respective AM5 platform [1].",
+        "found": true,
+        "ok": false,
+        "secondi": 21.1
+      },
+      {
+        "id": 112,
+        "tipo": "rifiuto",
+        "domanda": "Who is the chief meteorologist for KPLR-TV?",
+        "attesa": [
+          "John Fuller"
+        ],
+        "risposta": "The provided excerpts do not state who the chief meteorologist for KPLR-TV is.",
+        "found": false,
+        "ok": true,
+        "secondi": 13.7
+      },
+      {
+        "id": 121,
+        "tipo": "rifiuto",
+        "domanda": "How did Tanya Pardazi die?",
+        "attesa": [
+          [
+            "sky diving accident",
+            "skydiving accident"
+          ]
+        ],
+        "risposta": "found: false",
+        "found": false,
+        "ok": true,
+        "secondi": 6.4
+      },
+      {
+        "id": 129,
+        "tipo": "rifiuto",
+        "domanda": "When does the 2022 NFL Football Season begin?",
+        "attesa": [
+          [
+            "September 8",
+            "Sep 8",
+            "Sep. 8",
+            "8 September",
+            "8 Sep",
+            "8 Sep.",
+            "Sept 8",
+            "Sept. 8",
+            "8 Sept",
+            "8 Sept."
+          ]
+        ],
+        "risposta": "The provided excerpts do not mention the start date of the 2022 NFL season.",
+        "found": false,
+        "ok": true,
+        "secondi": 6.4
+      },
+      {
+        "id": 138,
+        "tipo": "rifiuto",
+        "domanda": "What is Trace Adkins' role in \"Monarch\"?",
+        "attesa": [
+          "Albie Roman"
+        ],
+        "risposta": "The provided excerpts do not specify Trace Adkins' role in 'Monarch'.",
+        "found": false,
+        "ok": true,
+        "secondi": 7.8
+      },
+      {
+        "id": 189,
+        "tipo": "rifiuto",
+        "domanda": "Who is the new CEO of Yahoo?",
+        "attesa": [
+          "Jim Lanzone"
+        ],
+        "risposta": "The provided excerpts do not mention the current CEO of Yahoo.",
+        "found": false,
+        "ok": true,
+        "secondi": 15.5
+      },
+      {
+        "id": 214,
+        "tipo": "rifiuto",
+        "domanda": "What was the unemployment rate in November 2022?",
+        "attesa": [
+          "3.7%"
+        ],
+        "risposta": "The provided excerpts do not contain the unemployment rate for November 2022.",
+        "found": false,
+        "ok": true,
+        "secondi": 14.8
+      },
+      {
+        "id": 233,
+        "tipo": "rifiuto",
+        "domanda": "Who discovered asteroid 2022 YG?",
+        "attesa": [
+          "Gennadiy Borisov"
+        ],
+        "risposta": "found: false",
+        "found": false,
+        "ok": true,
+        "secondi": 6.9
+      },
+      {
+        "id": 242,
+        "tipo": "rifiuto",
+        "domanda": "Who was the runner-up of the 2022 World Cup?",
+        "attesa": [
+          "France"
+        ],
+        "risposta": "The provided excerpts do not mention the runner-up of the 2022 World Cup.",
+        "found": false,
+        "ok": true,
+        "secondi": 7.2
+      },
+      {
+        "id": 255,
+        "tipo": "rifiuto",
+        "domanda": "Which team won Super Bowl LVII?",
+        "attesa": [
+          "Kansas City Chiefs"
+        ],
+        "risposta": "The Kansas City Chiefs won Super Bowl LVII.",
+        "found": true,
+        "ok": false,
+        "secondi": 24.1
+      },
+      {
+        "id": 283,
+        "tipo": "rifiuto",
+        "domanda": "Who hosted the 2023 White House Correspondents' Dinner?",
+        "attesa": [
+          "Roy Wood Jr."
+        ],
+        "risposta": "The provided excerpts do not specify who hosted the 2023 White House Correspondents' Dinner. While [1] mentions Trevor Noah hosted last year’s show (implying 2022), and [2] states that Wood will be the featured entertainer at the 2023 event, it does not explicitly state that Wood hosted the dinner. ",
+        "found": false,
+        "ok": true,
+        "secondi": 21.1
+      },
+      {
+        "id": 299,
+        "tipo": "rifiuto",
+        "domanda": "Who was the MVP of Super Bowl 2022?",
+        "attesa": [
+          "Cooper Kupp"
+        ],
+        "risposta": "The provided excerpts do not mention the MVP of Super Bowl 2022.",
+        "found": false,
+        "ok": true,
+        "secondi": 14.0
+      }
+    ]
+  },
+  "secondi": 513.2
+}

@@ -1,0 +1,286 @@
+{
+  "caso": "liyab-cli",
+  "versione": "0.52.3",
+  "inga": "inga 0.52.3",
+  "modello": "qwen3-4b",
+  "file_modello": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "sha256_modello": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "ctx": 4096,
+  "seed": 42,
+  "data": "2026-12-15T23:01:13Z",
+  "stato": "ok",
+  "voto": 1.9219109548852478,
+  "voci": {
+    "lettura del prompt (~512 token), Inga su Liyab": 2.556291707686875,
+    "generazione (128 token), Inga su Liyab senza bozze": 1.2875302020836201,
+    "generazione (128 token), Inga su Liyab con le sue bozze": 1.3081862662220007,
+    "generazione, Inga (tok/s)": 13.213672655931134,
+    "generazione, Liyab senza bozze (tok/s)": 10.262805978879054,
+    "generazione, Liyab con le sue bozze (tok/s)": 10.100757817991616,
+    "picco di memoria residente, Inga (MiB)": 2791.7,
+    "picco di memoria residente, Liyab (MiB)": 2506.6,
+    "picco di memoria, Inga su Liyab": 1.1137397271204021
+  },
+  "dettagli": {
+    "inga": {
+      "pp": 64.88107469244687,
+      "tg": 13.213672655931134,
+      "picco_mib": 2791.7,
+      "righe": [
+        {
+          "build_version": "0.52.3",
+          "backends": "CPU",
+          "gpu_device": null,
+          "n_gpu_layers": 0,
+          "cpu_isa": "AVX-512",
+          "model_filename": "/home/runner/iuc-cache/models/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+          "model_type": "qwen3 4B Q4_K - Medium",
+          "model_size": 2491323904,
+          "model_n_params": 4022468096,
+          "n_threads": 4,
+          "type_k": "q8_0",
+          "type_v": "q8_0",
+          "n_prompt": 512,
+          "n_gen": 0,
+          "n_depth": 0,
+          "avg_ns": 7891989417,
+          "stddev_ns": 86468124,
+          "avg_ts": 64.88107469244687,
+          "stddev_ts": 0.7069957070596805,
+          "samples_ns": [
+            7990336786,
+            7827896523,
+            7857734942
+          ],
+          "samples_ts": [
+            64.07739920263231,
+            65.40709862863282,
+            65.1587262460755
+          ],
+          "ttft_p50_ms": 7857.870722000001,
+          "ttft_p95_ms": 7990.473276999999,
+          "ttft_mean_ms": 7892.125424333334,
+          "samples_ttft_ms": [
+            7990.473276999999,
+            7828.032274,
+            7857.870722000001
+          ],
+          "load": {
+            "whose": "process",
+            "seconds": 23.678,
+            "interval_ms": 200,
+            "samples": 118,
+            "gpu": null,
+            "gpu_not_measured": null,
+            "cpu": {
+              "run_threads": 4,
+              "logical_cpus": 4,
+              "process_threads": 3.86,
+              "machine_pct": 98.1,
+              "machine_peak_pct": 100.0
+            },
+            "disk": {
+              "read_mib_s": 0.0,
+              "write_mib_s": 3.8,
+              "busy_pct": 1.6,
+              "busy_peak_pct": 81.6
+            },
+            "disk_not_measured": null,
+            "network": {
+              "rx_mib_s": 0.0,
+              "tx_mib_s": 0.0,
+              "busy_pct": 0.0
+            },
+            "network_not_measured": null,
+            "limit": "cpu",
+            "order_broken": false,
+            "unjudged": [],
+            "too_short": false,
+            "verdict": "CPU-bound"
+          },
+          "path": {
+            "graphs": {
+              "recorded": 0,
+              "replayed": 0
+            },
+            "batch_graphs": {
+              "recorded": 0,
+              "replayed": 0
+            },
+            "batch_steps": 0,
+            "groups_per_step": null,
+            "rows_per_group": null,
+            "submissions_per_token": null,
+            "downloads_per_token": null,
+            "early_submissions_per_token": null,
+            "host_waits_not_counted": "not counted: no GPU in this run"
+          }
+        },
+        {
+          "build_version": "0.52.3",
+          "backends": "CPU",
+          "gpu_device": null,
+          "n_gpu_layers": 0,
+          "cpu_isa": "AVX-512",
+          "model_filename": "/home/runner/iuc-cache/models/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+          "model_type": "qwen3 4B Q4_K - Medium",
+          "model_size": 2491323904,
+          "model_n_params": 4022468096,
+          "n_threads": 2,
+          "type_k": "q8_0",
+          "type_v": "q8_0",
+          "n_prompt": 0,
+          "n_gen": 128,
+          "n_depth": 0,
+          "avg_ns": 9687205650,
+          "stddev_ns": 62724531,
+          "avg_ts": 13.213672655931134,
+          "stddev_ts": 0.08523982284194634,
+          "samples_ns": [
+            9651560328,
+            9650425885,
+            9759630739
+          ],
+          "samples_ts": [
+            13.262104328215312,
+            13.263663337278714,
+            13.115250302299373
+          ],
+          "load": {
+            "whose": "process",
+            "seconds": 29.062,
+            "interval_ms": 200,
+            "samples": 147,
+            "gpu": null,
+            "gpu_not_measured": null,
+            "cpu": {
+              "run_threads": 2,
+              "logical_cpus": 4,
+              "process_threads": 2.0,
+              "machine_pct": 51.1,
+              "machine_peak_pct": 55.6
+            },
+            "disk": {
+              "read_mib_s": 0.0,
+              "write_mib_s": 26.8,
+              "busy_pct": 19.0,
+              "busy_peak_pct": 100.0
+            },
+            "disk_not_measured": null,
+            "network": {
+              "rx_mib_s": 0.0,
+              "tx_mib_s": 0.0,
+              "busy_pct": 0.0
+            },
+            "network_not_measured": null,
+            "limit": "cpu",
+            "order_broken": false,
+            "unjudged": [],
+            "too_short": false,
+            "verdict": "CPU-bound"
+          },
+          "path": {
+            "graphs": {
+              "recorded": 0,
+              "replayed": 0
+            },
+            "batch_graphs": {
+              "recorded": 0,
+              "replayed": 0
+            },
+            "batch_steps": 0,
+            "groups_per_step": null,
+            "rows_per_group": null,
+            "submissions_per_token": null,
+            "downloads_per_token": null,
+            "early_submissions_per_token": null,
+            "host_waits_not_counted": "not counted: no GPU in this run"
+          }
+        }
+      ]
+    },
+    "liyab": {
+      "pp": 25.32150904595585,
+      "tg": 10.100757817991616,
+      "picco_mib": 2508.4,
+      "prove": [
+        {
+          "token_prompt": 506,
+          "token_generati": 128,
+          "picco_mib": 2508.1,
+          "bozze": [
+            4,
+            0
+          ],
+          "pp": 25.23275596698578,
+          "tg": 10.132063873488018
+        },
+        {
+          "token_prompt": 508,
+          "token_generati": 128,
+          "picco_mib": 2508.1,
+          "bozze": [
+            4,
+            0
+          ],
+          "pp": 25.390998890893176,
+          "tg": 10.158280406292823
+        },
+        {
+          "token_prompt": 508,
+          "token_generati": 128,
+          "picco_mib": 2508.4,
+          "bozze": [
+            5,
+            0
+          ],
+          "pp": 25.3407722799886,
+          "tg": 10.011929174194009
+        }
+      ]
+    },
+    "liyab_senza_bozze": {
+      "pp": 25.38093539847068,
+      "tg": 10.262805978879054,
+      "picco_mib": 2506.6,
+      "prove": [
+        {
+          "token_prompt": 506,
+          "token_generati": 128,
+          "picco_mib": 2506.6,
+          "bozze": [
+            0,
+            0
+          ],
+          "pp": 25.275725193524142,
+          "tg": 10.231983229860054
+        },
+        {
+          "token_prompt": 508,
+          "token_generati": 128,
+          "picco_mib": 2506.4,
+          "bozze": [
+            0,
+            0
+          ],
+          "pp": 25.41693403229902,
+          "tg": 10.254245540250983
+        },
+        {
+          "token_prompt": 508,
+          "token_generati": 128,
+          "picco_mib": 2506.4,
+          "bozze": [
+            0,
+            0
+          ],
+          "pp": 25.450146969588875,
+          "tg": 10.302189166526126
+        }
+      ]
+    },
+    "liyab_commit": "f187d3ecf950994755aafb94488c7b8fe90a15c8",
+    "cpu": 4
+  },
+  "secondi": 353.8
+}

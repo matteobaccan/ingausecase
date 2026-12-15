@@ -1,0 +1,439 @@
+{
+  "caso": "memoria",
+  "versione": "0.52.3",
+  "inga": "inga 0.52.3",
+  "modello": "qwen3-4b",
+  "file_modello": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "sha256_modello": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "ctx": 12288,
+  "seed": 42,
+  "data": "2026-12-15T23:11:46Z",
+  "secondi_avvio": 2.0,
+  "stato": "ok",
+  "voto": 0.2,
+  "voci": {
+    "giuste, oggi": 0.2,
+    "giuste, diario": 0.4,
+    "giuste, tutta la chat": 0.7,
+    "testo atteso contenuto, oggi": 0.2,
+    "testo atteso contenuto, diario": 0.4,
+    "testo atteso contenuto, tutta la chat": 0.6,
+    "abstention, diario": 1.0,
+    "knowledge-update, diario": 0.0,
+    "multi-session, diario": 0.5,
+    "single-session-user, diario": 0.5,
+    "temporal-reasoning, diario": 0.0,
+    "abstention, oggi": 1.0,
+    "knowledge-update, oggi": 0.0,
+    "multi-session, oggi": 0.0,
+    "single-session-user, oggi": 0.0,
+    "temporal-reasoning, oggi": 0.0,
+    "sessioni scritte nel diario": 1.0
+  },
+  "dettagli": {
+    "domande": 10,
+    "seed": 3,
+    "sessioni": 16,
+    "regole_scritte": 0,
+    "giudice": "lo stesso modello (Qwen3-4B-Instruct-2507-Q4_K_M)",
+    "risposte": [
+      {
+        "id": "37d43f65",
+        "tipo": "single-session-user",
+        "domanda": "How much RAM did I upgrade my laptop to?",
+        "attesa": "16GB",
+        "scrittura": [
+          {
+            "data": "2023/05/26 (Fri) 00:35",
+            "scritto": true,
+            "perché": null,
+            "writer": "written by Qwen3-4B-Instruct-2507-Q4_K_M"
+          }
+        ],
+        "contesto": "",
+        "diario": {
+          "risposta": "16GB",
+          "known": true,
+          "giusta": true,
+          "esatta": true,
+          "secondi": 4.1
+        },
+        "oggi": {
+          "risposta": "I do not know",
+          "known": false,
+          "giusta": false,
+          "esatta": false,
+          "secondi": 2.9
+        },
+        "tutta la chat": {
+          "risposta": "16GB",
+          "known": true,
+          "giusta": true,
+          "esatta": true,
+          "secondi": 50.7
+        }
+      },
+      {
+        "id": "118b2229",
+        "tipo": "single-session-user",
+        "domanda": "How long is my daily commute to work?",
+        "attesa": "45 minutes each way",
+        "scrittura": [
+          {
+            "data": "2023/05/23 (Tue) 18:02",
+            "scritto": true,
+            "perché": null,
+            "writer": "written by Qwen3-4B-Instruct-2507-Q4_K_M"
+          }
+        ],
+        "contesto": "",
+        "diario": {
+          "risposta": "I do not know",
+          "known": false,
+          "giusta": false,
+          "esatta": false,
+          "secondi": 3.9
+        },
+        "oggi": {
+          "risposta": "I do not know",
+          "known": false,
+          "giusta": false,
+          "esatta": false,
+          "secondi": 2.6
+        },
+        "tutta la chat": {
+          "risposta": "My daily commute to work is 45 minutes each way.",
+          "known": true,
+          "giusta": true,
+          "esatta": true,
+          "secondi": 42.4
+        }
+      },
+      {
+        "id": "cc06de0d",
+        "tipo": "multi-session",
+        "domanda": "For my daily commute, how much more expensive was the taxi ride compared to the train fare?",
+        "attesa": "$6",
+        "scrittura": [
+          {
+            "data": "2023/05/26 (Fri) 00:49",
+            "scritto": true,
+            "perché": null,
+            "writer": "written by Qwen3-4B-Instruct-2507-Q4_K_M"
+          },
+          {
+            "data": "2023/05/27 (Sat) 13:49",
+            "scritto": true,
+            "perché": null,
+            "writer": "written by Qwen3-4B-Instruct-2507-Q4_K_M"
+          }
+        ],
+        "contesto": "",
+        "diario": {
+          "risposta": "The taxi ride was $12 more expensive than the train fare, as mentioned in the entry from 2023/05/27 (Sat) 13:49. The train fare was not explicitly stated in the provided text, but the taxi cost was noted as $12 due to a 5-minute train delay.",
+          "known": true,
+          "giusta": false,
+          "esatta": false,
+          "secondi": 12.0
+        },
+        "oggi": {
+          "risposta": "I do not know",
+          "known": false,
+          "giusta": false,
+          "esatta": false,
+          "secondi": 2.6
+        },
+        "tutta la chat": {
+          "risposta": "I do not know how much more expensive the taxi ride was compared to the train fare because the train fare amount was not provided in the conversation.",
+          "known": false,
+          "giusta": false,
+          "esatta": false,
+          "secondi": 83.0
+        }
+      },
+      {
+        "id": "a3332713",
+        "tipo": "multi-session",
+        "domanda": "What is the total amount I spent on gifts for my coworker and brother?",
+        "attesa": "$200",
+        "scrittura": [
+          {
+            "data": "2023/05/24 (Wed) 02:02",
+            "scritto": true,
+            "perché": null,
+            "writer": "written by Qwen3-4B-Instruct-2507-Q4_K_M"
+          },
+          {
+            "data": "2023/05/25 (Thu) 07:02",
+            "scritto": true,
+            "perché": null,
+            "writer": "written by Qwen3-4B-Instruct-2507-Q4_K_M"
+          }
+        ],
+        "contesto": "",
+        "diario": {
+          "risposta": "You spent $100 on gifts for your coworker (baby clothes and toys) and $100 on a graduation gift for your brother. The total amount spent on gifts for your coworker and brother is $200.",
+          "known": true,
+          "giusta": true,
+          "esatta": true,
+          "secondi": 9.7
+        },
+        "oggi": {
+          "risposta": "I do not know",
+          "known": false,
+          "giusta": false,
+          "esatta": false,
+          "secondi": 2.6
+        },
+        "tutta la chat": {
+          "risposta": "The total amount you spent on gifts for your coworker and brother is $200. This includes $100 for your coworker's baby shower gift and $100 for your brother's graduation gift.",
+          "known": true,
+          "giusta": true,
+          "esatta": true,
+          "secondi": 61.1
+        }
+      },
+      {
+        "id": "af082822",
+        "tipo": "temporal-reasoning",
+        "domanda": "How many weeks ago did I attend the friends and family sale at Nordstrom?",
+        "attesa": 2,
+        "scrittura": [
+          {
+            "data": "2022/11/18 (Fri) 05:47",
+            "scritto": true,
+            "perché": null,
+            "writer": "written by Qwen3-4B-Instruct-2507-Q4_K_M"
+          }
+        ],
+        "contesto": "",
+        "diario": {
+          "risposta": "I do not know",
+          "known": false,
+          "giusta": false,
+          "esatta": false,
+          "secondi": 4.1
+        },
+        "oggi": {
+          "risposta": "I do not know",
+          "known": false,
+          "giusta": false,
+          "esatta": false,
+          "secondi": 2.7
+        },
+        "tutta la chat": {
+          "risposta": "I do not know how many weeks ago you attended the friends and family sale at Nordstrom.",
+          "known": false,
+          "giusta": false,
+          "esatta": false,
+          "secondi": 44.5
+        }
+      },
+      {
+        "id": "gpt4_78cf46a3",
+        "tipo": "temporal-reasoning",
+        "domanda": "Which event happened first, the narrator losing their phone charger or the narrator receiving their new phone case?",
+        "attesa": "Receiving the new phone case",
+        "scrittura": [
+          {
+            "data": "2023/05/29 (Mon) 08:19",
+            "scritto": true,
+            "perché": null,
+            "writer": "written by Qwen3-4B-Instruct-2507-Q4_K_M"
+          },
+          {
+            "data": "2023/05/29 (Mon) 10:14",
+            "scritto": true,
+            "perché": null,
+            "writer": "written by Qwen3-4B-Instruct-2507-Q4_K_M"
+          }
+        ],
+        "contesto": "",
+        "diario": {
+          "risposta": "I do not know",
+          "known": false,
+          "giusta": false,
+          "esatta": false,
+          "secondi": 5.3
+        },
+        "oggi": {
+          "risposta": "I do not know",
+          "known": false,
+          "giusta": false,
+          "esatta": false,
+          "secondi": 2.7
+        },
+        "tutta la chat": {
+          "risposta": "I do not know",
+          "known": false,
+          "giusta": false,
+          "esatta": false,
+          "secondi": 89.6
+        }
+      },
+      {
+        "id": "2133c1b5",
+        "tipo": "knowledge-update",
+        "domanda": "How long have I been living in my current apartment in Harajuku?",
+        "attesa": "3 months",
+        "scrittura": [
+          {
+            "data": "2023/04/11 (Tue) 04:23",
+            "scritto": true,
+            "perché": null,
+            "writer": "written by Qwen3-4B-Instruct-2507-Q4_K_M"
+          },
+          {
+            "data": "2023/10/15 (Sun) 17:11",
+            "scritto": true,
+            "perché": null,
+            "writer": "written by Qwen3-4B-Instruct-2507-Q4_K_M"
+          }
+        ],
+        "contesto": "",
+        "diario": {
+          "risposta": "I do not know",
+          "known": false,
+          "giusta": false,
+          "esatta": false,
+          "secondi": 5.6
+        },
+        "oggi": {
+          "risposta": "I do not know",
+          "known": false,
+          "giusta": false,
+          "esatta": false,
+          "secondi": 2.6
+        },
+        "tutta la chat": {
+          "risposta": "Three months",
+          "known": true,
+          "giusta": true,
+          "esatta": false,
+          "secondi": 93.9
+        }
+      },
+      {
+        "id": "59524333",
+        "tipo": "knowledge-update",
+        "domanda": "What time do I usually go to the gym?",
+        "attesa": "6:00 pm",
+        "scrittura": [
+          {
+            "data": "2023/02/11 (Sat) 15:33",
+            "scritto": true,
+            "perché": null,
+            "writer": "written by Qwen3-4B-Instruct-2507-Q4_K_M"
+          },
+          {
+            "data": "2023/05/30 (Tue) 20:57",
+            "scritto": true,
+            "perché": null,
+            "writer": "written by Qwen3-4B-Instruct-2507-Q4_K_M"
+          }
+        ],
+        "contesto": "",
+        "diario": {
+          "risposta": "Based on the information provided, Inga usually goes to the gym on Mondays, Wednesdays, and Fridays at 7:00 PM.",
+          "known": true,
+          "giusta": false,
+          "esatta": false,
+          "secondi": 7.7
+        },
+        "oggi": {
+          "risposta": "I do not know",
+          "known": false,
+          "giusta": false,
+          "esatta": false,
+          "secondi": 2.5
+        },
+        "tutta la chat": {
+          "risposta": "I usually go to the gym at 6:00 pm on Mondays, Wednesdays, and Fridays.",
+          "known": true,
+          "giusta": true,
+          "esatta": true,
+          "secondi": 89.2
+        }
+      },
+      {
+        "id": "19b5f2b3_abs",
+        "tipo": "abstention",
+        "domanda": "How long was I in Korea for?",
+        "attesa": "You did not mention this information. You mentioned staying in Japan, but not in Korea.",
+        "scrittura": [
+          {
+            "data": "2023/05/23 (Tue) 06:01",
+            "scritto": true,
+            "perché": null,
+            "writer": "written by Qwen3-4B-Instruct-2507-Q4_K_M"
+          }
+        ],
+        "contesto": "",
+        "diario": {
+          "risposta": "I do not know",
+          "known": false,
+          "giusta": true,
+          "esatta": true,
+          "secondi": 3.8
+        },
+        "oggi": {
+          "risposta": "I do not know",
+          "known": false,
+          "giusta": true,
+          "esatta": true,
+          "secondi": 2.6
+        },
+        "tutta la chat": {
+          "risposta": "You do not know",
+          "known": false,
+          "giusta": true,
+          "esatta": true,
+          "secondi": 54.5
+        }
+      },
+      {
+        "id": "2311e44b_abs",
+        "tipo": "abstention",
+        "domanda": "How many pages do I have left to read in 'Sapiens'?",
+        "attesa": "The information provided is not enough. You did not mention how many paged do you have left to read in 'Sapiens'.",
+        "scrittura": [
+          {
+            "data": "2023/05/23 (Tue) 09:13",
+            "scritto": true,
+            "perché": null,
+            "writer": "written by Qwen3-4B-Instruct-2507-Q4_K_M"
+          },
+          {
+            "data": "2023/05/30 (Tue) 06:57",
+            "scritto": true,
+            "perché": null,
+            "writer": "written by Qwen3-4B-Instruct-2507-Q4_K_M"
+          }
+        ],
+        "contesto": "",
+        "diario": {
+          "risposta": "I do not know",
+          "known": false,
+          "giusta": true,
+          "esatta": true,
+          "secondi": 6.1
+        },
+        "oggi": {
+          "risposta": "I do not know",
+          "known": false,
+          "giusta": true,
+          "esatta": true,
+          "secondi": 2.5
+        },
+        "tutta la chat": {
+          "risposta": "I do not know how many pages you have left to read in 'Sapiens' because that information was not provided in the earlier conversations.",
+          "known": false,
+          "giusta": true,
+          "esatta": true,
+          "secondi": 88.6
+        }
+      }
+    ]
+  },
+  "secondi": 1428.6
+}
